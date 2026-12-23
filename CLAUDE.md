@@ -51,6 +51,8 @@ Gotchas:
 
 Everything is SVG drawn by the `Pen` class: clay lines (`l`, `s`, `r`, `o`, `arch`, `leaf`) and mirrors (`mi`, `row`). Reuse it for new `FOOD`, `FRONT` and `MARK` drawings so they match, and draw mirrors with it so they catch the light. The scene is 646 units high and scales to fit the screen.
 
+Colours that differ by theme use `light-dark()` variables in `:root`. The site opens in light for everyone, whatever the device setting. The button (`#th`) sets `data-theme`, saved in `localStorage` as `theme`.
+
 Motion must respect `prefers-reduced-motion` (`still` in the JS).
 
 ## Safety

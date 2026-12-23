@@ -8,6 +8,7 @@
 <title>Ahmedabad by auto</title>
 <meta name="claude:search" content="A visitor's guide to Ahmedabad made as a lippan kaam wall: white clay relief and coloured mirrors that catch the light. Scroll to drive an auto-rickshaw past restaurants, cafes, temples and mosques, then out to stepwells, bird lakes and the Statue of Unity. Every stop links to maps. Side-scrolling travel guide, places to eat, places to visit, day trips.">
 <meta name="description" content="A local’s guide to Ahmedabad: where to eat, what to see, and day trips. Hop in the auto and scroll.">
+<script>try{const t=localStorage.getItem('theme');if(t==='dark')document.documentElement.dataset.theme=t}catch{}</script>
 <link rel="canonical" href="https://079club.in/">
 <meta property="og:type" content="website"><meta property="og:site_name" content="079 Club"><meta property="og:url" content="https://079club.in/">
 <meta property="og:title" content="Ahmedabad by auto"><meta property="og:description" content="A local’s guide: where to eat, what to see, and day trips.">
@@ -16,8 +17,8 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23f5eee1'/%3E%3Cpath fill='%232457a0' d='M16 3 29 16 16 29 3 16z'/%3E%3Cpath fill='%23e0a32e' d='M16 9l7 7-7 7-7-7z'/%3E%3Ccircle cx='16' cy='16' r='3' fill='%23fff'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shrikhand&family=Mukta+Vaani:wght@400;600&display=swap">
 <style>
-:root{color-scheme:light dark;--wall:light-dark(#ebe3d6,#2a241f);--clay:light-dark(#fbf6ec,#51473d);--lit:light-dark(#ffffff,#7a6c5d);--shade:light-dark(#b5a794,#120e0b);--panel:light-dark(#f5eee1,#372f28);--deep:light-dark(#223a72,#f6e7cb);--wood:#3a2117;--cream:#f8ecd9;--amber:#f0b544}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;--wall:light-dark(#ebe3d6,#2a241f);--clay:light-dark(#fbf6ec,#51473d);--lit:light-dark(#ffffff,#7a6c5d);--shade:light-dark(#b5a794,#120e0b);--panel:light-dark(#f5eee1,#372f28);--deep:light-dark(#223a72,#f6e7cb);--wood:#3a2117;--cream:#f8ecd9;--amber:#f0b544}
+:root[data-theme=dark]{color-scheme:dark}
 /* mouse pointer: a clay arrow with a mirror, amber over things you can click */
 :root{--arrow:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32'%3E%3Cpath fill='%23fbf6ec' stroke='%233a2117' stroke-width='2' stroke-linejoin='round' d='M4 3V25L10 20 13.500 28 18 26 14.500 18.500H22z'/%3E%3Cpath fill='%232457a0' d='M9 10.500 12 14.500 9 18.500 6.500 14.500z'/%3E%3C/svg%3E") 4 3,auto;--arrow-on:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32'%3E%3Cpath fill='%23f0b544' stroke='%233a2117' stroke-width='2' stroke-linejoin='round' d='M4 3V25L10 20 13.500 28 18 26 14.500 18.500H22z'/%3E%3Cpath fill='%232457a0' d='M9 10.500 12 14.500 9 18.500 6.500 14.500z'/%3E%3C/svg%3E") 4 3,pointer}
 *{box-sizing:border-box;min-width:0}
@@ -64,7 +65,7 @@ input::-moz-range-thumb{width:56px;height:72px;background:none;border:0}
 #res{flex:1;overflow:auto;padding:20px max(20px,6vw) 30px}#none{font-size:20px}
 #more{font-size:18px;color:#d9c3a8}#more a{color:var(--amber);display:inline-block;padding:10px 2px;text-underline-offset:4px}
 /* tied to the window, not the scene, so it stays put when the card changes height */
-#fab{position:absolute;right:10px;top:max(8px,11.4vh);width:46px;height:46px;min-height:0;padding:0;border:0;border-radius:50%;display:grid;place-items:center;background:var(--wood);color:var(--amber);box-shadow:0 2px 8px #0006;z-index:1}#fab:hover{background:#54311f}
+#fab,#th{position:absolute;right:10px;top:max(8px,11.4vh);width:46px;height:46px;min-height:0;padding:0;border:0;border-radius:50%;display:grid;place-items:center;background:var(--wood);color:var(--amber);box-shadow:0 2px 8px #0006;z-index:1}#fab:hover,#th:hover{background:#54311f}#th{right:auto;left:10px}
 #all{columns:4 210px;column-gap:38px;max-width:1150px;padding-right:0}#all.few{columns:1}#all.few section{max-width:440px}
 #list section{break-inside:avoid;margin-bottom:24px}#list h2{font:400 23px/1.3 Shrikhand,sans-serif;color:var(--amber)}
 #list ul button{border:0;border-radius:0;font-weight:400;font-size:19px;padding:0;text-align:left;width:100%;border-bottom:1px solid #694534}
@@ -91,6 +92,7 @@ input::-moz-range-thumb{width:56px;height:72px;background:none;border:0}
   <div id="road" tabindex="0" role="region" aria-label="Road through Ahmedabad. Scroll or use the arrow keys to drive."><div id="world"></div></div>
   <div id="auto" aria-hidden="true"></div>
   <button id="fab" aria-label="Search places" title="Search"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M16 16 21 21M17.500 10.500A7 7 0 1 1 3.500 10.500A7 7 0 1 1 17.500 10.500" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg></button>
+  <button id="th"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
 </main>
 <section id="card" aria-label="This stop"><h2 id="nm"></h2><p id="nt"></p><div id="links"></div>
 <div id="row"><div id="sk"><input id="rg" type="range" min="0" max="1000" value="0" aria-label="Drive along the road"><svg id="gb" viewBox="0 0 64 52" aria-hidden="true"><g stroke="#fbf6ec" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
@@ -395,6 +397,10 @@ let back='open';const show=(f,b)=>{back=b;$('q').value='';find();$('list').hidde
 $('open').onclick=()=>show('shut','open');$('fab').onclick=()=>show('q','fab');
 const close=()=>{$('list').hidden=true;$(back).focus()};$('shut').onclick=close;$('list').onkeydown=e=>{if(e.key==='Escape')close()};
 $('all').onclick=e=>{const b=e.target.closest('button');if(b){go(shops[b.dataset.i]);road.focus({preventScroll:true})}};
+/* light unless dark is picked with the button; the choice is remembered */
+{const root=document.documentElement,dark=()=>root.dataset.theme==='dark';
+const paint=()=>{const d=dark(),t=`Switch to ${d?'light':'dark'} mode`;$('th').title=t;$('th').setAttribute('aria-label',t);$('th').querySelector('path').setAttribute('d',d?'M16 12A4 4 0 1 1 8 12A4 4 0 1 1 16 12M12 2.500V4.500M12 19.500V21.500M2.500 12H4.500M19.500 12H21.500M5.300 5.300 6.700 6.700M17.300 17.300 18.700 18.700M18.700 5.300 17.300 6.700M6.700 17.300 5.300 18.700':'M20 14.500A8.500 8.500 0 1 1 9.500 4A7 7 0 0 0 20 14.500z')};
+$('th').onclick=()=>{const t=dark()?'light':'dark';root.dataset.theme=t;try{localStorage.setItem('theme',t)}catch{}paint()};paint()}
 let due=0;new ResizeObserver(()=>{cancelAnimationFrame(due);due=requestAnimationFrame(()=>{const first=!now;size();if(first){road.scrollLeft=0;see()}})}).observe(scene);
 }
 </script>
