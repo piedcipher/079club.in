@@ -1,8 +1,8 @@
-![Ahmedabad by auto](og.jpg)
+![A local's guide to Ahmedabad](og.jpg)
 
 # 079club.in
 
-A local's guide to Ahmedabad, by auto. Scroll to drive.
+A local's guide to Ahmedabad. Where to eat, what to see, and day trips.
 
 ## About
 
