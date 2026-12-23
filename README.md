@@ -30,6 +30,11 @@ Everything is in `index.html`.
 
 [Open an issue](https://github.com/piedcipher/079club.in/issues/new?title=New%20place%3A%20) with the name, the area and what to order.
 
+## Good to know
+
+- These are personal picks. Timings, prices and places change, so check before you go.
+- The page has no ads, cookies or tracking code. It loads fonts from Google, and your light or dark choice is saved only on your device.
+
 ---
 
 Made with love by [tirth.today](https://tirth.today). [MIT license](LICENSE).

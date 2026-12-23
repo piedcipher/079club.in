@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://079club.in/sitemap.xml

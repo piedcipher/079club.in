@@ -44,6 +44,7 @@ Gotchas:
 - Group names are hard-coded in two lists: the List (`$('all').innerHTML`) and the title card buttons (in `see`). A stop with an unlisted `k` won't appear in the List.
 - An unknown `t`, `f` or `m` key throws and breaks the whole page.
 - Use a curly apostrophe (’) in `n` and `note`. In `q`, use a straight one inside double quotes.
+- `llms.txt` lists every place in plain text for AI tools. Update it whenever `STOPS` changes.
 - `KW` adds search words by `f` or `m` key. Add an entry when adding a new drawing.
 - Emoji beside names come from `EM` (by `f` or `m` key), with per-name overrides in `ONE`.
 
@@ -64,5 +65,6 @@ Motion must respect `prefers-reduced-motion` (`still` in the JS).
 
 ## Pending
 
+- When 079club.in works: change `https://piedcipher.github.io/079club.in/` to `https://079club.in/` in the head of `index.html` (canonical, `og:url`, `og:image`, JSON-LD) and in `llms.txt`. `robots.txt` and `sitemap.xml` already use the domain and only take effect there.
 - Ahmedabad Cartel: add the form link in `join:''`.
 - Confirm the areas for Madhupura Ambaji (Madhupura), D’Tallii Eggs (Navrangpura) and Fozzie’s (Bodakdev).
