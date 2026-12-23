@@ -18,19 +18,21 @@
 <style>
 :root{color-scheme:light dark;--wall:light-dark(#ebe3d6,#2a241f);--clay:light-dark(#fbf6ec,#51473d);--lit:light-dark(#ffffff,#7a6c5d);--shade:light-dark(#b5a794,#120e0b);--panel:light-dark(#f5eee1,#372f28);--deep:light-dark(#223a72,#f6e7cb);--wood:#3a2117;--cream:#f8ecd9;--amber:#f0b544}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+/* mouse pointer: a clay arrow with a mirror, amber over things you can click */
+:root{--arrow:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32'%3E%3Cpath fill='%23fbf6ec' stroke='%233a2117' stroke-width='2' stroke-linejoin='round' d='M4 3V25L10 20 13.500 28 18 26 14.500 18.500H22z'/%3E%3Cpath fill='%232457a0' d='M9 10.500 12 14.500 9 18.500 6.500 14.500z'/%3E%3C/svg%3E") 4 3,auto;--arrow-on:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32'%3E%3Cpath fill='%23f0b544' stroke='%233a2117' stroke-width='2' stroke-linejoin='round' d='M4 3V25L10 20 13.500 28 18 26 14.500 18.500H22z'/%3E%3Cpath fill='%232457a0' d='M9 10.500 12 14.500 9 18.500 6.500 14.500z'/%3E%3C/svg%3E") 4 3,pointer}
 *{box-sizing:border-box;min-width:0}
-html,body{height:100%}
+html,body{height:100%}html{cursor:var(--arrow)}a,#links button{cursor:var(--arrow-on)}
 body{margin:0;background:var(--wood);color:var(--cream);font:400 18px/1.35 "Mukta Vaani",system-ui,sans-serif;word-spacing:.08em;overflow:hidden;display:grid;grid-template-rows:minmax(0,1fr) auto auto}
 h1,h2,p,ul{margin:0;padding:0}ul{list-style:none}
-button{font:600 17px/1 "Mukta Vaani",sans-serif;color:var(--cream);background:none;border:1.5px solid #a98566;border-radius:8px;min-height:44px;padding:0 14px;cursor:pointer;flex:none}
+button{font:600 17px/1 "Mukta Vaani",sans-serif;color:var(--cream);background:none;border:1.5px solid #a98566;border-radius:8px;min-height:44px;padding:0 14px;cursor:var(--arrow-on);flex:none}
 button:hover{border-color:var(--amber)}
 :focus-visible{outline:3px solid var(--amber);outline-offset:2px}
 #scene{position:relative;overflow:hidden;background:radial-gradient(circle at 50% 46%,color-mix(in srgb,var(--lit) 75%,var(--wall)) 0,var(--wall) min(46vh,300px)) var(--wall)}
-#road{position:absolute;inset:0;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;cursor:grab;outline-offset:-4px}
+#road{position:absolute;inset:0;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;cursor:var(--arrow);outline-offset:-4px}
 #road::-webkit-scrollbar{display:none}#road.drag{cursor:grabbing}
 #world{display:flex;height:100%;width:max-content}
 .lot{height:100%;flex:none;position:relative;overflow:hidden}.lot svg{height:100%;width:auto;display:block;user-select:none;-webkit-user-select:none}
-.lot:not(.pre,.post) svg{width:100%}.lot.pre svg{position:absolute;right:0}.shop{cursor:pointer}
+.lot:not(.pre,.post) svg{width:100%}.lot.pre svg{position:absolute;right:0}.shop{cursor:var(--arrow-on)}#road.drag .shop{cursor:grabbing}
 .k{fill:none;stroke-linecap:round;stroke-linejoin:round}
 .k1{stroke:var(--shade)}.k2{stroke:var(--clay)}.k3{stroke:var(--lit)}
 .w{fill:var(--panel)}.gl{opacity:.5;transition:opacity .6s}.near .gl,#auto .gl{opacity:1}
@@ -61,7 +63,8 @@ input::-moz-range-thumb{width:56px;height:72px;background:none;border:0}
 #q{flex:1;min-width:0;max-width:440px;height:46px;border:1.5px solid #a98566;border-radius:23px;background:#4a2c1f;color:var(--cream);font:400 18px/1 "Mukta Vaani",sans-serif;padding:0 20px;-webkit-appearance:none;appearance:none}#q::placeholder{color:#d3b89d;opacity:1}#q::-webkit-search-cancel-button{filter:invert(1) grayscale(1)}
 #res{flex:1;overflow:auto;padding:20px max(20px,6vw) 30px}#none{font-size:20px}
 #more{font-size:18px;color:#d9c3a8}#more a{color:var(--amber);display:inline-block;padding:10px 2px;text-underline-offset:4px}
-#fab{position:absolute;right:10px;top:10px;width:46px;height:46px;min-height:0;padding:0;border:0;border-radius:50%;display:grid;place-items:center;background:var(--wood);color:var(--amber);box-shadow:0 2px 8px #0006;z-index:1}#fab:hover{background:#54311f}
+/* tied to the window, not the scene, so it stays put when the card changes height */
+#fab{position:absolute;right:10px;top:max(8px,11.4vh);width:46px;height:46px;min-height:0;padding:0;border:0;border-radius:50%;display:grid;place-items:center;background:var(--wood);color:var(--amber);box-shadow:0 2px 8px #0006;z-index:1}#fab:hover{background:#54311f}
 #all{columns:4 210px;column-gap:38px;max-width:1150px;padding-right:0}#all.few{columns:1}#all.few section{max-width:440px}
 #list section{break-inside:avoid;margin-bottom:24px}#list h2{font:400 23px/1.3 Shrikhand,sans-serif;color:var(--amber)}
 #list ul button{border:0;border-radius:0;font-weight:400;font-size:19px;padding:0;text-align:left;width:100%;border-bottom:1px solid #694534}
@@ -173,7 +176,7 @@ const STOPS=[
 {n:'Topspin',k:'Cafés',t:'house',f:'paddle',c:'b',note:'Table tennis, pool.',q:'Topspin Devarc Mall',o:['Devarc Mall, SG Highway']},
 {n:'Gordhan Thal',k:'Gujarati',t:'haveli',f:'thali',c:'b',note:'Gujarati thali.',q:'Gordhan Thal',o:['SG Highway']},
 {n:'The Blue Oven',k:'Meals',t:'glass',f:'pizza',c:'b',note:'Pizza.',q:'The Blue Oven',o:['Bodakdev','Thaltej','Vastrapur','CG Road']},
-{n:'Shankar’s',k:'Cafés',t:'glass',f:'ice',c:'a',note:'Ice cream library.',q:"Shankar's Ice Cream Library",o:['Bodakdev']},
+{n:'Shankar’s',k:'Cafés',t:'glass',f:'ice',c:'a',note:'Ice cream library.',q:"Shankar's Ice Cream Library",o:['Bodakdev','CG Road']},
 {n:'Fozzie’s',k:'Meals',t:'house',f:'pizza',c:'g',note:'Pizza.',q:"Fozzie's Pizzaiolo",o:['Bodakdev']},
 {n:'K’s Charcoal',k:'Meals',t:'haveli',f:'pizza',c:'b',note:'Italian.',q:"K's Charcoal",o:['Sindhu Bhavan Road']},
 {n:'Podi Cafe',k:'Breakfast',t:'stall',f:'dosa',c:'g',note:'South Indian.',q:'Podi Cafe',o:['Sindhu Bhavan Road']},
@@ -354,7 +357,7 @@ $('all').innerHTML=['See','Gujarati','Breakfast','Meals','Cafés','Events','Day 
 let ga=0,flying=0,S=1,W=0,cx=0,now=null,fly=0,lastX=0,vel=0,lean=0,awake=false,idle=0,setR=false,pt=null;const wheels=document.querySelectorAll('.wh');
 const mid=el=>el.L+el.w*S/2-W/2;
 const size=()=>{const keep=now;S=scene.clientHeight/646;W=scene.clientWidth;cx=W/2;pre.style.width=Math.max(0,cx-lots[0].w*S/2)+'px';post.style.width=Math.max(0,cx-lots[lots.length-1].w*S/2)+'px';every.forEach(l=>{if(l!==pre&&l!==post)l.style.width=Math.round(l.w*S)+'px'});every.forEach(l=>l.L=l.offsetLeft);
-  const A=$('auto').style;A.width=210*S+'px';A.height=150*S+'px';A.left=cx-100*S+'px';A.top=(551+46-144)*S+'px';$('fab').style.top=Math.max(8,122*S)+'px';if(keep&&!flying)road.scrollLeft=mid(keep);see();wake()};
+  const A=$('auto').style;A.width=210*S+'px';A.height=150*S+'px';A.left=cx-100*S+'px';A.top=(551+46-144)*S+'px';if(keep&&!flying)road.scrollLeft=mid(keep);see();wake()};
 const see=()=>{const x=road.scrollLeft,c=x+W/2;let best=null,bd=1e9;for(const l of stops){const d=Math.abs(l.L+l.w*S/2-c);if(d<bd){bd=d;best=l}}
   const mx=road.scrollWidth-road.clientWidth;setR=true;$('rg').value=mx?x/mx*1000:0;$('sk').style.setProperty('--p',`calc(28px + (100% - 56px)*${mx?(x/mx).toFixed(4):0})`);setR=false;
   if(best!==now){now?.classList.remove('near');now=best;now.classList.add('near');const s=now.s;$('nm').innerHTML=`<span>${s.n}</span>${ic(em(s))}`;$('nt').textContent=s.start===2?'One last chai.':s.start?'A local’s guide to Ahmedabad.':s.note;
