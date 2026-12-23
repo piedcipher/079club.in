@@ -53,6 +53,13 @@ Everything is SVG drawn by the `Pen` class: clay lines (`l`, `s`, `r`, `o`, `arc
 
 Motion must respect `prefers-reduced-motion` (`still` in the JS).
 
+## Safety
+
+- The `Content-Security-Policy` tag in the head blocks outside scripts, network requests, forms and frames. A new outside font, image or script needs its host added there, or the browser blocks it.
+- Never put user input or URL text into `innerHTML`; use `textContent`. `innerHTML` is only for data written in this file.
+- Links that open a new tab need `rel="noopener"`.
+- Never commit keys, tokens or phone numbers. The repo is public.
+
 ## Pending
 
 - Ahmedabad Cartel: add the form link in `join:''`.
