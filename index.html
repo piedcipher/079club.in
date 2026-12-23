@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ahmedabad by auto</title>
+<meta name="claude:search" content="A visitor's guide to Ahmedabad made as a lippan kaam wall: white clay relief and coloured mirrors that catch the light. Scroll to drive an auto-rickshaw past restaurants, cafes, temples and mosques, then out to stepwells, bird lakes and the Statue of Unity. Every stop links to maps. Side-scrolling travel guide, places to eat, places to visit, day trips.">
+<meta name="description" content="A local’s guide to Ahmedabad: where to eat, what to see, and day trips. Hop in the auto and scroll.">
+<link rel="canonical" href="https://079club.in/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="079 Club"><meta property="og:url" content="https://079club.in/">
+<meta property="og:title" content="Ahmedabad by auto"><meta property="og:description" content="A local’s guide: where to eat, what to see, and day trips.">
+<meta property="og:image" content="https://079club.in/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#3a2117">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23f5eee1'/%3E%3Cpath fill='%232457a0' d='M16 3 29 16 16 29 3 16z'/%3E%3Cpath fill='%23e0a32e' d='M16 9l7 7-7 7-7-7z'/%3E%3Ccircle cx='16' cy='16' r='3' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shrikhand&family=Mukta+Vaani:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light dark;--wall:light-dark(#ebe3d6,#2a241f);--clay:light-dark(#fbf6ec,#51473d);--lit:light-dark(#ffffff,#7a6c5d);--shade:light-dark(#b5a794,#120e0b);--panel:light-dark(#f5eee1,#372f28);--deep:light-dark(#223a72,#f6e7cb);--wood:#3a2117;--cream:#f8ecd9;--amber:#f0b544}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--wood);color:var(--cream);font:400 18px/1.35 "Mukta Vaani",system-ui,sans-serif;word-spacing:.08em;overflow:hidden;display:grid;grid-template-rows:minmax(0,1fr) auto auto}
+h1,h2,p,ul{margin:0;padding:0}ul{list-style:none}
+button{font:600 17px/1 "Mukta Vaani",sans-serif;color:var(--cream);background:none;border:1.5px solid #a98566;border-radius:8px;min-height:44px;padding:0 14px;cursor:pointer;flex:none}
+button:hover{border-color:var(--amber)}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+#scene{position:relative;overflow:hidden;background:radial-gradient(circle at 50% 46%,color-mix(in srgb,var(--lit) 75%,var(--wall)) 0,var(--wall) min(46vh,300px)) var(--wall)}
+#road{position:absolute;inset:0;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;cursor:grab;outline-offset:-4px}
+#road::-webkit-scrollbar{display:none}#road.drag{cursor:grabbing}
+#world{display:flex;height:100%;width:max-content}
+.lot{height:100%;flex:none;position:relative;overflow:hidden}.lot svg{height:100%;width:auto;display:block;user-select:none;-webkit-user-select:none}
+.lot:not(.pre,.post) svg{width:100%}.lot.pre svg{position:absolute;right:0}.shop{cursor:pointer}
+.k{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.k1{stroke:var(--shade)}.k2{stroke:var(--clay)}.k3{stroke:var(--lit)}
+.w{fill:var(--panel)}.gl{opacity:.5;transition:opacity .6s}.near .gl,#auto .gl{opacity:1}
+.c{opacity:.42;transition:opacity .35s}.near .c{opacity:1}.bd{fill:var(--amber);opacity:0;transition:opacity .35s}.near .bd{opacity:1}.near .bd~text:not(.s){fill:#1d2f6b}
+@media(prefers-reduced-motion:reduce){.c,.bd{transition:none}}
+text{fill:var(--deep);text-anchor:middle;font-family:Shrikhand,"Mukta Vaani",sans-serif;font-weight:400}
+#auto{position:absolute;pointer-events:none}#auto svg{display:block;width:100%;height:100%;overflow:visible}
+.wh{transform-box:fill-box;transform-origin:center}
+#card{border-top:7px solid #5b3726;padding:12px max(16px,4vw) 2px;display:grid;grid-template-rows:auto minmax(26px,auto) minmax(44px,auto) auto;gap:0}
+#card h2{font:400 27px/1.25 Shrikhand,sans-serif}
+#links{display:flex;gap:4px 20px;overflow-x:auto;white-space:nowrap;scrollbar-width:none;align-items:center}
+#links a,#links button{color:var(--amber);font:600 18px/1 "Mukta Vaani",sans-serif;min-height:44px;display:flex;align-items:center;gap:6px;text-underline-offset:5px;flex:none;border:0;padding:0;text-decoration:underline}
+#links.all{flex-wrap:wrap;overflow:visible;gap:2px 28px;padding:12px 0 14px}
+@media(max-width:640px){#links.all{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;gap:4px 12px}#links.all button{font-size:17px;min-height:42px;gap:7px}}
+#links svg{width:15px;height:15px;color:#7fd08a}
+#row{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 10px;align-items:end}
+#sk{flex:1 0 100%;position:relative;height:72px}
+/* the Sabarmati */
+#sk::before{content:'';position:absolute;inset:auto 0 0;height:14px;background:linear-gradient(90deg,#5fa8e6 var(--p,0%),#6d5a55 var(--p,0%));-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='14'%3E%3Cg fill='none' stroke='%23000' stroke-width='3'%3E%3Cpath d='M-18 4Q-9 0 0 4T18 4T36 4T54 4'/%3E%3Cpath d='M-18 11Q-9 7 0 11T18 11T36 11T54 11' opacity='.55'/%3E%3C/g%3E%3C/svg%3E") var(--f,0) 0/36px 14px repeat-x;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='14'%3E%3Cg fill='none' stroke='%23000' stroke-width='3'%3E%3Cpath d='M-18 4Q-9 0 0 4T18 4T36 4T54 4'/%3E%3Cpath d='M-18 11Q-9 7 0 11T18 11T36 11T54 11' opacity='.55'/%3E%3C/g%3E%3C/svg%3E") var(--f,0) 0/36px 14px repeat-x}
+input[type=range]{-webkit-appearance:none;appearance:none;display:block;position:relative;width:100%;height:72px;margin:0;cursor:grab;background:none}
+input:active{cursor:grabbing}
+input::-webkit-slider-thumb{-webkit-appearance:none;width:56px;height:72px;background:none;border:0}
+input::-moz-range-thumb{width:56px;height:72px;background:none;border:0}
+#gb{position:absolute;left:var(--p,28px);bottom:20px;width:62px;height:50px;transform:translateX(-50%);pointer-events:none;overflow:visible}
+#g1{transform-origin:20px 46px}#g2{transform-origin:45px 46px}
+#list{position:fixed;inset:0;background:var(--wood);padding:14px 0 0;z-index:3;display:flex;flex-direction:column}#list[hidden]{display:none}
+#bar{display:flex;gap:12px;padding:0 max(20px,6vw) 14px;border-bottom:1px solid #694534;justify-content:space-between}
+#q{flex:1;min-width:0;max-width:440px;height:46px;border:1.5px solid #a98566;border-radius:23px;background:#4a2c1f;color:var(--cream);font:400 18px/1 "Mukta Vaani",sans-serif;padding:0 20px;-webkit-appearance:none;appearance:none}#q::placeholder{color:#d3b89d;opacity:1}#q::-webkit-search-cancel-button{filter:invert(1) grayscale(1)}
+#res{flex:1;overflow:auto;padding:20px max(20px,6vw) 30px}#none{font-size:20px}
+#fab{position:absolute;right:10px;top:10px;width:46px;height:46px;min-height:0;padding:0;border:0;border-radius:50%;display:grid;place-items:center;background:var(--wood);color:var(--amber);box-shadow:0 2px 8px #0006;z-index:1}#fab:hover{background:#54311f}
+#all{columns:4 210px;column-gap:38px;max-width:1150px;padding-right:0}#all.few{columns:1}#all.few section{max-width:440px}
+#list section{break-inside:avoid;margin-bottom:24px}#list h2{font:400 23px/1.3 Shrikhand,sans-serif;color:var(--amber)}
+#list ul button{border:0;border-radius:0;font-weight:400;font-size:19px;padding:0;text-align:left;width:100%;border-bottom:1px solid #694534}
+#shut{width:46px;height:46px;padding:0;display:grid;place-items:center;background:var(--wood)}
+#links button{text-decoration:none}#nm{white-space:nowrap}@media(max-width:374px){#card h2{font-size:22px;line-height:34px}}
+#all .em{display:inline-block;width:1.7em}#nm .em{margin-left:.4em;font-size:.85em}
+#rib{justify-self:center;border:0;border-radius:0;min-height:32px;padding:4px 26px;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:0 5px;color:#d9c3a8;font-size:13.5px;font-weight:400;line-height:1.2;word-spacing:0;background:#573a2b;clip-path:polygon(0 0,100% 0,calc(100% - 9px) 50%,100% 100%,0 100%,9px 50%)}
+#rib b{font:400 14.5px/1.2 Shrikhand,sans-serif}#rib b,#rib span{white-space:nowrap}#rib:hover{background:#664636}#rib:focus-visible{outline-offset:-4px}
+#rib i{font-style:normal;white-space:nowrap;margin-left:5px;padding:2px 8px;border:1px dashed #b99a7e;border-radius:9px;font-size:12.5px}
+#rib.live{color:#2c180f;background:linear-gradient(#f6c65b,#e0a32e)}#rib.live i{border:0;background:#2c180f;color:#f8ecd9}#rib.live:focus-visible{outline-color:#2c180f}
+@media(max-width:430px){#rib .who{display:none}#rib{padding-inline:15px;font-size:12.5px;gap:0 4px}#rib b{font-size:13.5px}}
+@media(max-height:560px){#rib{min-height:28px;padding-block:2px}}
+@media(max-width:640px){#row button{flex:1}}
+#soon{font-weight:600;color:#d9c3a8}
+#by{text-align:center;white-space:nowrap;font-size:15px;line-height:1;color:#d9c3a8}#by a{color:var(--amber);display:inline-block;padding:12px 2px;text-underline-offset:4px}
+@media(max-height:560px){#card{position:relative}#by{position:absolute;right:max(16px,4vw);top:0}}
+[hidden]{display:none!important}
+@media(max-height:560px){#links.all{display:flex;gap:0 20px;padding:0}#card{grid-template-rows:auto auto minmax(44px,auto) auto;padding-block:4px}#row{flex-wrap:nowrap}#sk{flex:1;height:62px}input[type=range]{height:62px}#gb{bottom:15px;height:46px}#nt{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main id="scene">
+  <div id="road" tabindex="0" role="region" aria-label="Road through Ahmedabad. Scroll or use the arrow keys to drive."><div id="world"></div></div>
+  <div id="auto" aria-hidden="true"></div>
+  <button id="fab" aria-label="Search places" title="Search"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M16 16 21 21M17.500 10.500A7 7 0 1 1 3.500 10.500A7 7 0 1 1 17.500 10.500" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg></button>
+</main>
+<section id="card" aria-label="This stop"><h2 id="nm"></h2><p id="nt"></p><div id="links"></div>
+<div id="row"><div id="sk"><input id="rg" type="range" min="0" max="1000" value="0" aria-label="Drive along the road"><svg id="gb" viewBox="0 0 64 52" aria-hidden="true"><g stroke="#fbf6ec" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<g id="g1"><path fill="none" stroke="#c98a5b" stroke-width="2.4" d="M24 19 29 12M16 19 11 13"/><path fill="none" stroke="#f0b544" stroke-width="2" d="M28 14 35 3M12 15 6 4"/><path fill="#d8436b" d="M14 26h12l9 20Q20 52 5 46z"/><path fill="#4f9e48" d="M15.500 17h9l1.500 9H14z"/><circle cx="15.500" cy="9" r="2.600" fill="#1c0f0a" stroke="none"/><circle cx="20" cy="11" r="4.500" fill="#a8683f"/><path stroke="none" fill="#1c0f0a" d="M15.400 10.500a4.700 4.700 0 0 1 9.200 0Q20 7 15.400 10.500z"/><g stroke="none" fill="#ffe08a"><circle cx="11" cy="43" r="1.700"/><circle cx="17" cy="44.500" r="1.700"/><circle cx="23" cy="44.500" r="1.700"/><circle cx="29" cy="43" r="1.700"/><path d="M20 30l2.400 3-2.400 3-2.400-3z"/></g></g>
+<g id="g2"><path fill="none" stroke="#c98a5b" stroke-width="2.4" d="M40 19 35 12M50 19 55 13"/><path fill="none" stroke="#f0b544" stroke-width="2" d="M36 14 29 3M54 15 60 4"/><path fill="none" stroke-width="4.500" d="M42 33 40 47M48 33 50 47"/><path fill="#3b74c4" d="M40.500 17h9l2 9 5 9Q45 39 33.500 35l5-9z"/><path stroke="#f0b544" stroke-width="2.200" d="M39 26h12"/><circle cx="45" cy="11" r="4.500" fill="#a8683f"/><path fill="#e0a32e" d="M39.800 9.500Q40 3.500 46 4t4.500 5.500Q45 6.500 39.800 9.500z"/></g></g></svg></div><button id="any">Anywhere</button><button id="open">List</button></div><p id="by">Built with love by <a href="https://tirth.today" target="_blank" rel="noopener">tirth.today</a> 🦇</p></section>
+<button id="rib"><b>Ahmedabad Cartel WhatsApp</b> <span class="who">(techies, nerds, fanatics)</span> <i>Opening soon</i></button>
+<div id="list" hidden role="dialog" aria-label="All places"><div id="bar"><input id="q" type="search" placeholder="Pizza, Bodakdev, temple…" aria-label="Search places" autocomplete="off" enterkeyhint="go"><button id="shut" aria-label="Close" title="Close"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 5 19 19M19 5 5 19" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg></button></div><div id="res"><p id="none" role="status"></p><div id="all"></div></div></div>
+<script>
+{
+/* ===== stops in driving order. n name, k group, t front, f food, c glass colour, o map links, q map search, v veg at Vijay ===== */
+const STOPS=[
+{start:1,m:'title',w:400,n:'Where to?'},
+{z:'Old City'},
+{n:'Jagannath Temple',k:'See',m:'temple',note:'Rath Yatra starts here.',q:'Jagannath Temple Jamalpur',o:['Jamalpur']},
+{n:'Madhupura Ambaji',k:'See',m:'ambaji',note:'Go during Navratri.',q:'Ambaji Temple Madhupura',o:['Madhupura']},
+{m:'teen',w:320},
+{n:'Chandravilas',k:'Gujarati',t:'haveli',f:'fafda',c:'a',w:400,hi:1,note:'Fafda, hot jalebi. Since around 1900.',q:'Chandravilas Restaurant Gandhi Road',o:['Gandhi Road']},
+{n:'Manek Chowk',k:'Meals',m:'manek',w:400,note:'Street food, at night.',q:'Manek Chowk',o:['Old City']},
+{n:'Lucky',k:'Breakfast',t:'stall',f:'chai',c:'g',note:'Chai, bun maska.',q:'Lucky Restaurant Lal Darwaja',o:['Lal Darwaja']},
+{n:'Sidi Saiyyed Mosque',k:'See',m:'jali',note:'Stone tree window, 1573.',q:'Sidi Saiyyed Mosque',o:['Lal Darwaja']},
+{n:'Agashiye',k:'Gujarati',t:'haveli',f:'thali',c:'g',note:'Rooftop Gujarati thali.',q:'Agashiye House of MG',o:['Lal Darwaja']},
+{n:'Das Khaman',k:'Gujarati',t:'stall',f:'khaman',c:'a',note:'Khaman since 1922.',q:'Das Khaman',o:['Danapith','Nehrunagar','Paldi','Gota']},
+{n:'Raipur Bhajiya',k:'Gujarati',t:'stall',f:'bhajiya',c:'b',note:'Bhajiya since 1933.',q:'Raipur Bhajiya House',o:['Raipur Gate']},
+{n:'Kankaria Lake',k:'See',m:'kankaria',w:400,note:'Closed Mondays.',q:'Kankaria Lake',o:['Maninagar']},
+{z:'Shahibaug'},
+{n:'Hutheesing Temple',k:'See',m:'jain',w:400,note:'Jain temple, white marble.',q:'Hutheesing Jain Temple',o:['Shahibaug Road']},
+{n:'Camp Hanuman',k:'See',m:'hanuman',note:'Carry photo ID.',q:'Camp Hanuman Temple',o:['Shahibaug']},
+{z:'Sabarmati'},
+{n:'Sabarmati Ashram',k:'See',m:'ashram',w:400,note:'Gandhiji’s home. Free entry.',q:'Sabarmati Ashram',o:['Ashram Road']},
+{n:'Riverfront',k:'See',m:'river',w:400,note:'Evening walk.',q:'Sabarmati Riverfront',o:['Sabarmati']},
+{n:'Atal Bridge',k:'See',m:'atal',w:440,note:'Footbridge. Ticketed.',q:'Atal Bridge',o:['Sabarmati Riverfront']},
+{m:'bridge',w:960},
+{z:'Ashram Road'},
+{n:'Oshwal',k:'Gujarati',t:'stall',f:'fafda',c:'a',note:'Fafda, jalebi.',q:'Oshwal fafda jalebi',o:['Ashram Road']},
+{n:'Karma Cafe',k:'Cafés',t:'house',f:'cup',c:'g',note:'At Gandhiji’s Navajivan Trust.',q:'Karma Cafe Navajivan Trust',o:['Ashram Road']},
+{n:'Patang',k:'Meals',m:'patang',note:'Revolving restaurant.',q:'Patang Revolving Restaurant',o:['Ashram Road']},
+{n:'Sankalp',k:'Meals',t:'haveli',f:'dosa',c:'a',note:'South Indian.',q:'Sankalp Restaurant',o:['Ashram Road','Paldi','CG Road','Vaishnodevi Circle']},
+{z:'Ellis Bridge'},
+{n:'Gopi Dining Hall',k:'Gujarati',t:'haveli',f:'thali',c:'a',note:'Gujarati thali.',q:'Gopi Dining Hall',o:['Ellis Bridge']},
+{n:'Mayflower',k:'Meals',t:'house',f:'wok',c:'b',note:'Chinese. Open 24x7.',q:'Mayflower Restaurant The Westend Hotel',o:['Ellis Bridge']},
+{z:'Panchvati'},
+{n:'Fuel by Nomad',k:'Meals',t:'glass',f:'pizza',c:'g',note:'High-protein pizza.',q:'Fuel by Nomad Pizza',o:['Panchvati']},
+{z:'Law Garden'},
+{n:'Law Garden',k:'See',m:'lawg',w:400,note:'Chaniya choli market, evenings.',q:'Law Garden Night Market',o:['Ellis Bridge']},
+{n:'Swati Snacks',k:'Gujarati',t:'glass',f:'dish',c:'g',note:'Gujarati snacks.',q:'Swati Snacks',o:['Law Garden','Ambli Road','GIFT City']},
+{z:'CG Road'},
+{n:'Kovallam',k:'Meals',t:'haveli',f:'dosa',c:'g',note:'South Indian.',q:'Kovallam Restaurant',o:['CG Road','Satellite','Ambli Road','Vaishnodevi Circle','Infocity Gandhinagar']},
+{n:'Honest',k:'Meals',t:'stall',f:'pav',c:'a',note:'Pav bhaji.',q:'Honest Restaurant',o:['CG Road','Ambavadi','Satellite']},
+{z:'Ambawadi'},
+{n:'Parimal Garden',k:'See',m:'parimal',w:400,note:'Pond, shade, a slow walk.',q:'Parimal Garden',o:['Ambawadi']},
+{n:'Project Cafe',k:'Cafés',t:'house',f:'cup',c:'a',note:'Art and coffee.',q:'The Project Cafe',o:['Ambawadi']},
+{z:'Commerce Six Roads'},
+{n:'Brewgarten',k:'Cafés',t:'garden',f:'cup',c:'g',note:'Laptop friendly.',q:'Brewgarten',o:['Commerce Six Roads','Vijay Cross Roads']},
+{n:'Shambhu’s',k:'Cafés',t:'stall',f:'glass',c:'b',note:'Coffee.',q:"Shambhu's Coffee Bar",o:['Find one near you']},
+{n:'Wok On Fire',k:'Meals',t:'glass',f:'wok',c:'a',note:'Pan-Asian.',q:'Wok On Fire',o:['Navrangpura','Rajpath Rangoli Road']},
+{n:'Khichdi Etc',k:'Meals',t:'house',f:'khichdi',c:'a',note:'Khichdi.',q:'Khichdi Etc',o:['Navrangpura','Prahlad Nagar','Satellite','Maninagar','Chandkheda']},
+{n:'DosBros',k:'Meals',t:'stall',f:'taco',c:'g',note:'Mexican.',q:'DosBros Fresh Mexican Grill',o:['Navrangpura','Thaltej','Nexus Ahmedabad One']},
+{n:'D’Tallii Eggs',k:'Meals',t:'stall',f:'egg',c:'b',note:'Eggs.',q:"D'Tallii Eggs",o:['Navrangpura']},
+{n:'Little French House',k:'Cafés',t:'house',f:'croissant',c:'b',note:'French bakery.',q:'Little French House',o:['Navrangpura']},
+{z:'Vijay Cross Roads'},
+{n:'OCD Culture',k:'Cafés',t:'glass',f:'cup',c:'b',note:'Laptop friendly.',q:'OCD Culture',o:['Vijay Cross Roads','Bodakdev']},
+{n:'Lollo Rosso',k:'Meals',t:'house',f:'bowl',c:'g',note:'Bowls.',q:'Lollo Rosso',o:['Vijay Cross Roads','Bodakdev','Shantigram','Airport T1'],v:1},
+{z:'University Road'},
+{n:'Amdavad ni Gufa',k:'See',m:'gufa',w:400,note:'Underground gallery. Closed Mondays.',q:'Amdavad ni Gufa',o:['University Road']},
+{n:'Zen Cafe',k:'Cafés',t:'garden',f:'cup',c:'g',note:'Beside the Gufa.',q:'Zen Cafe Amdavad ni Gufa',o:['University Road']},
+{n:'Mad House',k:'Breakfast',t:'house',f:'egg',c:'a',note:'Breakfast.',q:'The Mad House Cafe',o:['University Road']},
+{n:'Mainline Coffee',k:'Cafés',t:'glass',f:'cup',c:'g',note:'Roasted in Ahmedabad.',q:'Mainline Coffee',o:['Navrangpura']},
+{z:'IIM Road'},{m:'iim',w:400},
+{n:'SandwichworkZ',k:'Breakfast',t:'stall',f:'sand',c:'g',note:'Breakfast.',q:'SandwichworkZ',o:['IIM Road']},
+{n:'What’s On',k:'Events',m:'events',w:400,note:'Talks, workshops, startup meetups.',o:[],l:[['AMA','https://www.amaindia.org/'],['eChai','https://echai.ventures/ahmedabad']]},
+{n:'Kaffa',k:'Cafés',t:'glass',f:'cup',c:'a',note:'Coffee.',q:'Kaffa',o:['IIM Road']},
+{z:'Prahlad Nagar'},
+{n:'Madhavrao',k:'Meals',t:'haveli',f:'thali',c:'b',note:'Maharashtrian.',q:'Madhavrao',o:['Prahlad Nagar']},
+{n:'Nini’s Kitchen',k:'Meals',t:'house',f:'dish',c:'b',note:'Continental.',q:"Nini's Kitchen",o:['Prahlad Nagar','Panchvati','Science City','Bopal','Chandkheda','Infocity Gandhinagar']},
+{z:'Sarkhej'},
+{n:'Sarkhej Roza',k:'See',m:'roza',w:400,note:'Tombs, a mosque, a lake.',q:'Sarkhej Roza',o:['Makarba']},
+{n:'Vishalla',k:'Gujarati',t:'garden',f:'thali',c:'a',note:'Village-style dinner.',q:'Vishalla Restaurant',o:['Vasna']},
+{z:'Ambli'},
+{n:'Capiche',k:'Meals',t:'glass',f:'pizza',c:'g',note:'Pizza, tiramisu.',q:'Capiche',o:['Ambli']},
+{z:'Bodakdev'},
+{n:'Sip of Hope',k:'Cafés',t:'glass',f:'cup',c:'g',note:'Laptop friendly.',q:'Sip Of Hope The Coffee House',o:['Bodakdev']},
+{n:'Frame O One',k:'Cafés',t:'glass',f:'cup',c:'b',note:'Laptop friendly.',q:'Frame O One cafe',o:['Bodakdev']},
+{n:'Topspin',k:'Cafés',t:'house',f:'paddle',c:'b',note:'Table tennis, pool.',q:'Topspin Devarc Mall',o:['Devarc Mall, SG Highway']},
+{n:'Gordhan Thal',k:'Gujarati',t:'haveli',f:'thali',c:'b',note:'Gujarati thali.',q:'Gordhan Thal',o:['SG Highway']},
+{n:'The Blue Oven',k:'Meals',t:'glass',f:'pizza',c:'b',note:'Pizza.',q:'The Blue Oven',o:['Bodakdev','Thaltej','Vastrapur','CG Road']},
+{n:'Shankar’s',k:'Cafés',t:'glass',f:'ice',c:'a',note:'Ice cream library.',q:"Shankar's Ice Cream Library",o:['Bodakdev']},
+{n:'Fozzie’s',k:'Meals',t:'house',f:'pizza',c:'g',note:'Pizza.',q:"Fozzie's Pizzaiolo",o:['Bodakdev']},
+{n:'K’s Charcoal',k:'Meals',t:'haveli',f:'pizza',c:'b',note:'Italian.',q:"K's Charcoal",o:['Sindhu Bhavan Road']},
+{n:'Podi Cafe',k:'Breakfast',t:'stall',f:'dosa',c:'g',note:'South Indian.',q:'Podi Cafe',o:['Sindhu Bhavan Road']},
+{n:'Ishtaa',k:'Meals',t:'haveli',f:'dosa',c:'g',note:'South Indian.',q:'Ishtaa Truly South Indian',o:['Bodakdev']},
+{n:'Arpana’s Chai Nashta',k:'Breakfast',t:'stall',f:'chai',c:'a',note:'Chai, nasta.',q:"Arpana's Chai Nashta",o:['Bodakdev']},
+{n:'Under the Neem Trees',k:'Gujarati',t:'garden',f:'thali',c:'g',w:400,note:'Three restaurants.',q:'Under The Neem Trees',o:['Neem Chowk (Gujarati)','Neem County','Neem Dream']},
+{z:'Thaltej'},
+{n:'Palladium',k:'See',m:'mall',w:400,note:'Mall.',q:'Palladium Ahmedabad',o:['SG Highway']},
+{n:'Cafe Levels',k:'Cafés',t:'garden',f:'cup',c:'a',note:'',q:'Cafe Levels',o:['Thaltej']},
+{n:'Bhookh Lagi Hai',k:'Meals',t:'stall',f:'momo',c:'b',note:'Tandoori, momos.',q:'Bhookh Lagi Hai',o:['Thaltej','Darpan Circle','Satellite','Gota','Chandkheda','Infocity Gandhinagar']},
+{n:'Ciao Pizzeria',k:'Meals',t:'house',f:'pizza',c:'a',note:'Pizza.',q:'Ciao Pizzeria',o:['Thaltej','Shela']},
+{n:'Momento',k:'Meals',t:'garden',f:'pizza',c:'b',note:'Hot chocolate, wood-fired pizza. Best in winter.',q:'Momento cafe',o:['Thaltej']},
+{z:'Adalaj',km:20},
+{n:'Adalaj ni Vav',k:'Day trips',m:'vav',w:400,note:'Stepwell, five storeys deep.',q:'Adalaj Stepwell',o:['Adalaj'],out:1},
+{z:'Thol',km:25},
+{n:'Thol',k:'Day trips',m:'thol',w:400,note:'Bird lake. Winter mornings.',q:'Thol Bird Sanctuary',o:['Thol'],out:1},
+{z:'Nal Sarovar',km:70},
+{n:'Nal Sarovar',k:'Day trips',m:'nal',w:400,note:'Flamingos, boats. Nov to March.',q:'Nal Sarovar Bird Sanctuary',o:['Nal Sarovar'],out:1},
+{z:'Lothal',km:80},
+{n:'Lothal',k:'Day trips',m:'lothal',w:400,note:'Harappan port town.',q:'Lothal archaeological site',o:['Lothal'],out:1},
+{z:'Modhera',km:100},
+{n:'Modhera Sun Temple',k:'Day trips',m:'modhera',w:400,note:'11th century. Go with Rani ki Vav.',q:'Modhera Sun Temple',o:['Modhera'],out:1},
+{z:'Patan',km:130},
+{n:'Rani ki Vav',k:'Day trips',m:'rani',w:400,note:'On the ₹100 note.',q:'Rani ki Vav Patan',o:['Patan'],out:1},
+{z:'Champaner',km:150},
+{n:'Champaner',k:'Day trips',m:'champaner',w:400,note:'UNESCO site, below Pavagadh.',q:'Champaner Pavagadh Archaeological Park',o:['Champaner'],out:1},
+{z:'Vijaynagar',km:160},
+{n:'Polo Forest',k:'Day trips',m:'polo',w:400,note:'Forest, old ruins. Monsoon or winter.',q:'Polo Forest',o:['Vijaynagar'],out:1},
+{z:'Ekta Nagar',km:190},
+{n:'Statue of Unity',k:'Day trips',m:'unity',w:400,note:'182 metres. Usually closed Mondays.',q:'Statue of Unity',o:['Ekta Nagar'],out:1},
+{start:2,m:'end',w:400,n:'Maati and mirrors'},
+/* when the join form exists, put its link in join:'' and the button goes live */
+{n:'Ahmedabad Cartel',k:'Group',m:'kitli',w:400,note:'Side projects, tech banter, impromptu café working. Keep it civil.',soon:1,join:'',o:[]}
+];
+const $=i=>document.getElementById(i),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const url=(s,o)=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(s.q+' '+(/^Find/.test(o)?'':o.replace(/ \(.*/,''))+(s.out?' Gujarat':' Ahmedabad'));
+const GL={a:[224,163,46],g:[79,158,72],b:[36,87,160],s:[190,202,208],n:[104,66,44],w:[236,240,240]};
+const G=k=>`rgb(${GL[k]})`;
+
+/* ---- clay coils + mirrors ---- */
+let sd=11;const rn=()=>(sd=(sd*16807)%2147483647)/2147483647-.5,F=n=>n.toFixed(1);
+class Pen{constructor(){this.d='';this.t='';this.c='';this.m=''}
+  put(d,o={}){if(o.f)this.c+=o.f==='w'&&!o.gl?`<path class="w" d="${d}"/>`:`<path class="gl" d="${d}" fill="${G(o.f)}"/>`;if(!o.no)this[o.t?'t':'d']+=d;return this}
+  l(p,o={}){return this.put('M'+p.map(q=>q.map(F).join(' ')).join('L')+(o.z?'Z':''),o)}
+  s(p,o={}){const m=(a,b)=>F((a[0]+b[0])/2)+' '+F((a[1]+b[1])/2),n=p.length;let d;if(o.z){d='M'+m(p[n-1],p[0]);for(let i=0;i<n;i++)d+=`Q${F(p[i][0])} ${F(p[i][1])} ${m(p[i],p[(i+1)%n])}`;d+='Z'}else{d=`M${F(p[0][0])} ${F(p[0][1])}`;for(let i=1;i<n-1;i++)d+=`Q${F(p[i][0])} ${F(p[i][1])} ${i===n-2?p[n-1].map(F).join(' '):m(p[i],p[i+1])}`}return this.put(d,o)}
+  r(x,y,w,h,o={}){return this.l([[x,y],[x+w,y],[x+w,y+h],[x,y+h]],{...o,z:1})}
+  o(x,y,a,b=a,o={}){return this.put(`M${F(x-a)} ${F(y)}a${a} ${b} 0 1 0 ${2*a} 0a${a} ${b} 0 1 0 ${-2*a} 0Z`,o)}
+  arch(x,y,w,h,o={}){return this.put(`M${x} ${y+h}V${F(y+h*.35)}Q${x} ${F(y+h*.12)} ${x+w/2} ${y}Q${x+w} ${F(y+h*.12)} ${x+w} ${F(y+h*.35)}V${y+h}Z`,o)}
+  mi(x,y,r=5,k='s',t='d'){const d=t==='o'?`M${F(x-r)} ${F(y)}a${r} ${r} 0 1 0 ${2*r} 0a${r} ${r} 0 1 0 ${-2*r} 0Z`:t==='t'?`M${F(x-r)} ${F(y+r*.8)}L${F(x)} ${F(y-r)}L${F(x+r)} ${F(y+r*.8)}Z`:t==='v'?`M${F(x-r)} ${F(y-r*.8)}L${F(x)} ${F(y+r)}L${F(x+r)} ${F(y-r*.8)}Z`:`M${F(x)} ${F(y-r)}L${F(x+r*.75)} ${F(y)}L${F(x)} ${F(y+r)}L${F(x-r*.75)} ${F(y)}Z`;this.m+=`<path class="m" data-x="${F(x)}" data-y="${F(y)}" data-k="${k}" fill="${G(k)}" d="${d}"/>`;return this}
+  row(x,X,y,g,r,ks='s',t='d'){const n=Math.max(1,Math.round((X-x)/g));for(let i=0;i<=n;i++)this.mi(x+(X-x)*i/n,y,r,ks[i%ks.length],t);return this}
+  leaf(x,y,a,L=20,k='g'){const c=Math.cos(a),s=Math.sin(a),q=(u,v)=>[x+u*c-v*s,y+u*s+v*c];this.s([q(0,0),q(L*.5,-L*.34),q(L,0),q(L*.5,L*.34)],{z:1,t:1});const[u,v]=q(L*.52,0);return this.mi(u,v,L*.17,k,'o')}
+  out(){const k=(d,w)=>d?`<path class="k k1" stroke-width="${w}" transform="translate(${w*.28} ${w*.36})" d="${d}"/><path class="k k2" stroke-width="${w}" d="${d}"/><path class="k k3" stroke-width="${w*.3}" transform="translate(${-w*.18} ${-w*.2})" d="${d}"/>`:'';return this.c+k(this.t,3.4)+k(this.d,6)+this.m}}
+
+/* ---- food above the sign ---- */
+const FOOD={
+bhajiya(p,x){p.o(x,120,64,12,{f:'s'});[[-34,102,17],[0,106,18],[34,102,17],[-17,78,17],[18,80,17],[1,56,15]].forEach(([a,b,q],i)=>p.o(x+a,b,q,q-2,{f:'a',t:1}).mi(x+a-4,b-3,3.5,i%2?'n':'g','o').mi(x+a+5,b+4,3,'n','o'))},
+ice(p,x){p.l([[x-24,84],[x+24,84],[x,136]],{z:1,f:'a'}).l([[x-14,104],[x+6,86]],{t:1}).l([[x+14,104],[x-6,86]],{t:1}).o(x-15,68,19,18,{f:'w',gl:1}).o(x+15,68,19,18,{f:'n'}).o(x,42,19,18,{f:'g'}).mi(x,42,5,'a','o').mi(x-16,66,4,'b','o').mi(x+17,66,4,'a','o')},
+croissant(p,x){p.put(`M${x-62} 116Q${x-58} 54 ${x} 50Q${x+58} 54 ${x+62} 116Q${x+44} 122 ${x+36} 106Q${x+22} 88 ${x} 88Q${x-22} 88 ${x-36} 106Q${x-44} 122 ${x-62} 116Z`,{f:'a'});[[-46,72,-26,96],[-18,53,-10,88],[18,53,10,88],[46,72,26,96]].forEach(([a,b,c,d])=>p.l([[x+a,b],[x+c,d]],{t:1}));p.mi(x,68,5,'n').mi(x-33,82,5,'n').mi(x+33,82,5,'n')},
+pav(p,x){p.o(x,118,66,13,{f:'s'}).put(`M${x-58} 104Q${x-54} 78 ${x-26} 78Q${x} 78 ${x+2} 104Z`,{f:'a'}).put(`M${x-34} 84Q${x-30} 56 ${x-4} 56Q${x+20} 58 ${x+20} 84Z`,{f:'a'}).o(x+34,98,24,15,{f:'n'}).mi(x+28,96,5,'g','o').mi(x+40,94,5,'a').mi(x+34,104,4,'w','o')},
+khaman(p,x){p.o(x,120,62,11,{f:'s'});[[-46,84],[-10,84],[26,84],[-28,54],[8,54]].forEach(([a,b])=>{p.r(x+a-6,b,32,28,{f:'a'});p.mi(x+a+4,b+9,4,'n','o').mi(x+a+16,b+18,4,'g','o')});p.leaf(x+4,50,-1.9,22).leaf(x+10,50,-1,22)},
+wok(p,x){p.put(`M${x-54} 88Q${x-40} 130 ${x} 130Q${x+40} 130 ${x+54} 88Z`,{f:'n'}).l([[x-58,88],[x+58,88]]).l([[x+54,92],[x+90,80]]);[-34,-14,6,26].forEach((d,i)=>p.s([[x+d-8,84],[x+d-6,64],[x+d+8,58],[x+d+14,72],[x+d+4,84]],{t:1}).mi(x+d+4,72,6,'gab'[i%3],'o'));p.s([[x-20,48],[x-28,36],[x-14,26]],{t:1}).s([[x+14,48],[x+6,34],[x+20,22]],{t:1})},
+khichdi(p,x){p.put(`M${x-52} 84Q${x-44} 130 ${x} 130Q${x+44} 130 ${x+52} 84Z`,{f:'s'}).put(`M${x-50} 82Q${x-28} 52 ${x} 52Q${x+28} 52 ${x+50} 82Z`,{f:'a'}).l([[x-56,84],[x+56,84]]);p.mi(x-22,72,5,'g','o').mi(x-4,64,5,'n','o').mi(x+16,72,5,'g','o');p.row(x-34,x+34,102,17,6,'bs');[-10,12].forEach(d=>p.s([[x+d,44],[x+d-8,34],[x+d+4,22]],{t:1}))},
+dosa(p,x){p.o(x,116,64,14,{f:'g'}).put(`M${x-60} 100L${x+48} 72Q${x+64} 82 ${x+54} 98L${x-52} 118Q${x-64} 112 ${x-60} 100Z`,{f:'a'}).l([[x-36,98],[x+28,82]],{t:1});p.o(x-30,62,17,12,{f:'w',gl:1,t:1}).o(x+12,54,17,12,{f:'n',t:1})},
+taco(p,x){p.put(`M${x-58} 122Q${x-54} 58 ${x} 56Q${x+54} 58 ${x+58} 122Z`,{f:'a'});for(let i=0;i<7;i++){const a=3.5+i*.4;p.leaf(x+50*Math.cos(a),114+54*Math.sin(a),a,24,'gan'[i%3])}p.row(x-30,x+30,104,20,6,'ns','o')},
+paddle(p,x){p.o(x-10,76,38,38,{f:'b'}).l([[x+14,104],[x+24,96],[x+48,122],[x+38,130]],{z:1,f:'n'});for(let i=0;i<8;i++)p.mi(x-10+25*Math.cos(i*.785),76+25*Math.sin(i*.785),5,'s');p.o(x+54,54,11,11,{f:'w',gl:1})},
+chai(p,x){[-28,28].forEach(d=>p.l([[x+d-19,68],[x+d-13,128],[x+d+13,128],[x+d+19,68]],{z:1,f:'n'}).l([[x+d-17,84],[x+d+17,84]],{t:1}).mi(x+d-6,106,5,'a').mi(x+d+6,106,5,'a').s([[x+d,60],[x+d-8,48],[x+d+6,38],[x+d-2,26]],{t:1}))},
+fafda(p,x){for(let i=0;i<4;i++)p.l([[x-62+i*15,44+i*3],[x-50+i*15,42+i*3],[x-36+i*15,124],[x-48+i*15,126]],{z:1,f:'a',t:1});const s=[];for(let t=0;t<15.5;t+=.6)s.push([x+42+t*1.9*Math.cos(t),94+t*1.9*Math.sin(t)]);p.o(x+42,94,30,30,{f:'a',no:1}).s(s)},
+thali(p,x){p.o(x,86,60,42,{f:'s'});p.o(x-28,72,14,10,{f:'a',t:1}).o(x+2,64,14,10,{f:'n',t:1}).o(x+31,74,14,10,{f:'g',t:1}).o(x-10,102,24,14,{f:'a',t:1}).o(x+30,102,11,8,{f:'w',gl:1,t:1})},
+cup(p,x){p.put(`M${x-36} 76Q${x-34} 128 ${x} 128Q${x+34} 128 ${x+36} 76Z`,{f:'w'}).o(x,76,36,9,{f:'n'}).s([[x+35,86],[x+60,82],[x+56,110],[x+28,112]]);[-13,3,19].forEach(d=>p.s([[x+d,60],[x+d-8,50],[x+d+6,40],[x+d-2,28]],{t:1}))},
+glass(p,x){p.l([[x-24,42],[x-17,128],[x+17,128],[x+24,42]],{z:1,f:'n'}).l([[x-22,62],[x+22,62]],{t:1}).l([[x+4,96],[x+18,24],[x+34,20]],{t:1});p.mi(x-7,82,6).mi(x+7,102,6)},
+dish(p,x){p.o(x,112,58,14,{f:'s'}).put(`M${x-40} 108Q${x-34} 60 ${x} 58Q${x+34} 60 ${x+40} 108Z`,{f:'a'});p.mi(x-16,88,6,'g','o').mi(x+4,76,6,'w','o').mi(x+18,94,6,'g','o');[-12,12].forEach(d=>p.s([[x+d,48],[x+d-8,40],[x+d+2,28]],{t:1}))},
+bowl(p,x){p.put(`M${x-54} 82Q${x-46} 130 ${x} 130Q${x+46} 130 ${x+54} 82Z`,{f:'b'}).o(x-26,74,13,10,{f:'g',t:1}).o(x+2,70,14,12,{f:'a',t:1}).o(x+29,75,11,9,{f:'w',gl:1,t:1}).l([[x-58,82],[x+58,82]]).l([[x+12,58],[x+50,26]],{t:1}).l([[x+22,62],[x+60,32]],{t:1})},
+egg(p,x){p.o(x-12,88,48,36,{f:'n'}).s([[x-44,88],[x-32,68],[x-12,72],[x+8,66],[x+18,86],[x+8,106],[x-14,102],[x-32,110]],{z:1,f:'w',gl:1,t:1}).o(x-10,87,11,10,{f:'a',t:1}).l([[x+36,82],[x+76,66]])},
+sand(p,x){p.l([[x-54,108],[x,46],[x+54,108]],{z:1,f:'a'}).s([[x-60,118],[x-40,127],[x-20,117],[x,127],[x+20,117],[x+40,127],[x+60,118]],{t:1});p.row(x-44,x+44,119,22,6,'g','o');p.l([[x-54,132],[x+54,132]])},
+momo(p,x){p.o(x,120,62,11,{f:'n'});[[-31,102],[31,102],[0,80]].forEach(([a,b])=>{p.put(`M${x+a-26} ${b+10}Q${x+a-24} ${b-22} ${x+a} ${b-24}Q${x+a+24} ${b-22} ${x+a+26} ${b+10}Z`,{f:'w',gl:1});[-10,0,10].forEach(d=>p.l([[x+a+d,b-2],[x+a+d*.2,b-18]],{t:1}))})},
+pizza(p,x){p.l([[x-48,48],[x+48,48],[x,130]],{z:1,f:'a'}).l([[x-56,44],[x+56,44]]);p.mi(x-18,64,8,'n','o').mi(x+16,64,8,'g','o').mi(x,92,8,'n','o')}
+};
+/* ---- shopfronts: sign 150-206, ground 440 ---- */
+const guy=(p,x,y,f)=>p.o(x,y-58,9,10,{f:'n',t:1}).l([[x-10,y-46],[x+10,y-46],[x+13,y-16],[x-13,y-16]],{z:1,f,t:1}).l([[x-6,y-16],[x-6,y]],{t:1}).l([[x+6,y-16],[x+6,y]],{t:1});
+const pot=(p,x)=>{p.l([[x-12,416],[x+12,416],[x+8,440],[x-8,440]],{z:1,f:'n',t:1});[-2.2,-1.57,-.94].forEach(a=>p.leaf(x,414,a,26))};
+const win=(p,x,y,w,h)=>p.r(x,y,w,h,{f:'b'}).l([[x+w/2,y],[x+w/2,y+h]],{t:1}).l([[x,y+h/2],[x+w,y+h/2]],{t:1});
+const FRONT={
+haveli(p,x,h,c,hi){p.r(x-h,212,h*2,228,{f:'w'});const n=h>150?5:3,g=h*2/n;for(let i=0;i<n;i++){const a=x-h+g*i+g*.2;p.arch(a,226,g*.6,56,{f:i%2?'n':c})}p.l([[x-h-12,284],[x+h+12,284]]).l([[x-h-12,312],[x+h+12,312]]);p.row(x-h+4,x+h-4,298,17,6,c+'s');p.arch(x-31,340,62,100,{f:'n'}).l([[x,346],[x,440]],{t:1});(hi?[-1]:[-1,1]).forEach(d=>{const u=x+d*(h*.62);p.o(u,376,24,24,{t:1});for(let i=0;i<8;i++)p.mi(u+16*Math.cos(i*.785),376+16*Math.sin(i*.785),4.5,i%2?c:'s');p.mi(u,376,7,c,'o')})},
+stall(p,x,h,c){p.r(x-h,212,h*2,228,{f:'w'});const n=6,g=h*2.16/n,s=x-h*1.08;for(let i=0;i<n;i++)p.put(`M${F(s+g*i)} 212V240Q${F(s+g*(i+.5))} 266 ${F(s+g*(i+1))} 240V212Z`,{f:i%2?'w':c});guy(p,x,356,'w');[-70,-38,38,70].forEach(d=>p.r(x+d-10,316,20,24,{f:d%4?'a':'s',t:1}));p.r(x-h+12,346,h*2-24,94,{f:'w'});for(let i=0;i<7;i++)p.mi(x-h+30+i*(h*2-60)/6,393,13,[c,'s'][i%2],'d')},
+glass(p,x,h,c,hi,work){p.r(x-h,212,h*2,228,{f:'w'}).r(x-h+16,232,h*1.14,150,{f:'b'}).r(x+h-72,244,56,196,{f:c}).o(x+h-26,346,3,3,{t:1});const a=x-h+16+h*.57;p.l([[a,232],[a,256]],{t:1}).l([[a-20,274],[a-12,256],[a+12,256],[a+20,274]],{z:1,f:'a',t:1}).l([[a-46,350],[a+46,350]]);if(work)p.l([[a-22,348],[a-28,322],[a+8,322],[a+10,348]],{z:1,f:'s',t:1});else p.put(`M${a-26} 326Q${a-20} 348 ${a} 348Q${a+20} 348 ${a+26} 326Z`,{f:'a',t:1});p.row(x-h+24,x-h+8+h*1.14,410,26,8,c+'s','t')},
+house(p,x,h,c){p.r(x-h,212,h*2,228,{f:'w'});win(p,x-h+18,238,54,64);win(p,x+h-72,238,54,64);p.arch(x-28,318,56,122,{f:c}).o(x+14,388,3,3,{t:1});p.leaf(x,300,-1.57,28,c).leaf(x,300,-2.6,24,c).leaf(x,300,-.54,24,c);pot(p,x-h+38);pot(p,x+h-38);p.row(x-h+20,x+h-20,320,(h*2-40),7,'a','o')},
+garden(p,x,h,c){[-1,1].forEach(d=>{const a=x+d*(h-14);p.l([[a,440],[a,318]]).o(a,268,44,48,{});for(let i=0;i<9;i++){const u=i*.7;p.leaf(a+10*Math.cos(u),268+10*Math.sin(u),u,27,i%3?'g':'s')}});p.s([[x-h+36,236],[x-40,278],[x+40,278],[x+h-36,236]],{t:1});[-60,-30,0,30,60].forEach(d=>p.mi(x+d,272-Math.abs(d)*.18,7,'a','o'));p.put(`M${x-60} 356Q${x-50} 312 ${x} 308Q${x+50} 312 ${x+60} 356Z`,{f:c}).l([[x,356],[x,440]]).l([[x-40,398],[x+40,398]]);[-1,1].forEach(d=>p.l([[x+d*56,440],[x+d*56,412],[x+d*36,412],[x+d*36,440]],{t:1}))}
+};
+/* ---- sights ---- */
+const flag=(p,x,y)=>p.l([[x,y],[x,y-34]],{t:1}).l([[x,y-34],[x+30,y-26],[x,y-16]],{z:1,f:'a',t:1});
+const bird=(p,x,y,s,k='w')=>{p.s([[x-22*s,y-4*s],[x-14*s,y-18*s],[x+10*s,y-16*s],[x+20*s,y],[x,y+9*s],[x-18*s,y+6*s]],{z:1,f:k,gl:1,t:1}).s([[x+14*s,y-8*s],[x+30*s,y-22*s],[x+18*s,y-42*s],[x+28*s,y-54*s],[x+38*s,y-46*s]],{t:1}).l([[x-4*s,y+9*s],[x-4*s,y+48*s]],{t:1}).l([[x+5*s,y+9*s],[x+5*s,y+48*s]],{t:1}).mi(x-2*s,y-4*s,5*s,'b')};
+const waves=(p,x,X,ys)=>ys.forEach((y,r)=>{for(let a=x+r%2*30;a<X-40;a+=64)p.s([[a,y],[a+12,y-9],[a+24,y],[a+36,y+8],[a+48,y]],{t:1});p.row(x+44,X-20,y+12,64,5,'bs')});
+const vav=(p,x,n,H)=>{for(let i=0;i<n;i++){const h=H-i*(H*.17),y=86+i*(354/n),b=354/n;p.l([[x-h,y],[x+h,y]]).l([[x-h,y],[x-h,y+b]]).l([[x+h,y],[x+h,y+b]]);const c=n-i,g=h*2/(c+1);p.row(x-h+12,x+h-12,y+11,18,5,['as','gs','bs'][i%3],'t');for(let k=0;k<=c;k++){const a=x-h+g*k+g*.16;p.arch(a,y+24,g*.68,b-26,{f:k===c/2?'n':'n',t:1})}}};
+/* big diamond and peacocks */
+const gem=(p,x,y)=>{[[150,190],[104,132],[52,66]].forEach(([a,b],i)=>{p.l([[x,y-b],[x+a,y],[x,y+b],[x-a,y]],{z:1,f:i===2?'w':0});const n=[11,8,4][i],k=i===2?.6:.88;[[1,1],[1,-1],[-1,1],[-1,-1]].forEach(([u,v])=>{for(let j=0;j<n;j++){const t=(j+.5)/n;p.mi(x+u*a*k*t,y+v*b*k*(1-t),7,'sasgsb'[(j+i)%6])}})});p.mi(x,y,15,'s','o');[-1,1].forEach(d=>{for(let i=-2;i<3;i++)p.leaf(x+d*158,y,(d>0?0:3.1416)+i*.42,34,i%2?'a':'g')})};
+const mor=(p,x,y,d)=>{for(let i=0;i<7;i++){const a=(d>0?3.4:-.26)+d*i*.24;const c=Math.cos(a),s=Math.sin(a);p.l([[x,y],[x+c*62,y+s*62]],{t:1});p.o(x+c*74,y+s*74,11,11,{f:'g',t:1}).mi(x+c*74,y+s*74,5,'b','o')}p.o(x+d*6,y-4,24,17,{f:'b'}).s([[x+d*22,y-10],[x+d*36,y-26],[x+d*28,y-48],[x+d*36,y-62],[x+d*50,y-56]]).l([[x+d*50,y-56],[x+d*62,y-50]],{t:1}).l([[x-4,y+13],[x-4,y+36]],{t:1}).l([[x+8,y+13],[x+8,y+36]],{t:1});[-6,2,10].forEach(q=>p.mi(x+d*38+q*.6,y-74-Math.abs(q-2)*-.3,4,'a','o'))};
+const MARK={
+kitli(p,w){const n=6,g=222/n;for(let i=0;i<n;i++)p.put(`M${34+g*i} 138V170Q${34+g*(i+.5)} 196 ${34+g*(i+1)} 170V138Z`,{f:i%2?'w':'a'});p.row(44,246,128,20,6,'gsas','t').l([[48,182],[48,440]]).l([[242,182],[242,440]]).l([[145,186],[145,208]],{t:1}).mi(145,218,9,'a','o');
+p.r(48,342,194,98,{f:'w'}).l([[36,342],[254,342]]);p.row(66,224,372,26,9,'gsas');
+p.r(80,322,62,18,{f:'n',t:1}).put('M80 318Q78 272 111 270Q144 272 142 318Z',{f:'s'}).l([[142,300],[166,276]]).s([[90,278],[92,246],[130,246],[132,278]]).o(111,264,5,5,{f:'n',t:1});p.row(94,128,300,17,5,'bsb');[166,178].forEach((x,i)=>p.s([[x,266-i*6],[x-7,252-i*6],[x+6,240-i*6],[x,226-i*6]],{t:1}));
+[186,210].forEach(x=>p.l([[x-8,316],[x-6,338],[x+6,338],[x+8,316]],{z:1,f:'n',t:1}));
+guy(p,290,420,'b');guy(p,330,420,'g');guy(p,370,420,'a');p.l([[272,410],[390,410]]).l([[282,410],[282,440]]).l([[380,410],[380,440]]);p.l([[318,392],[342,392]],{t:1}).l([[320,392],[315,374],[337,374],[341,392]],{z:1,f:'s',t:1});
+p.put('M268 300Q262 262 300 262H362Q392 264 388 290Q386 318 356 316H312L296 334L298 316Q270 318 268 300Z',{f:'w'}).l([[312,280],[300,290],[312,300]],{t:1}).l([[346,280],[358,290],[346,300]],{t:1}).l([[334,276],[324,304]],{t:1})},
+end(p,w){p.put('M200 112L191 92L186 108Q176 112 172 124Q150 98 108 96Q56 96 26 128Q58 126 72 150Q92 138 112 156Q134 146 152 168Q180 166 200 204Q220 166 248 168Q266 146 288 156Q308 138 328 150Q342 126 374 128Q344 96 292 96Q250 98 228 124Q224 112 214 108L209 92Z',{f:'b'});[[70,122],[104,118],[104,138],[138,124],[142,146],[168,146]].forEach(([x,y],i)=>{p.mi(x,y,8,'sas'[i%3]).mi(400-x,y,8,'sas'[i%3])});p.mi(200,140,10,'s','o').mi(194,118,3,'w','o').mi(206,118,3,'w','o');p.r(112,286,176,154,{f:'w'}).l([[100,286],[300,286]]).l([[104,352],[296,352]]);[126,176,226].forEach((x,k)=>p.arch(x,298,48,46,{f:k%2?'n':'a'}));p.row(116,284,362,21,6,'bsgs').row(108,292,277,23,7,'asgsbs','t').arch(172,374,56,66,{f:'n'});[130,250].forEach(x=>p.r(x,380,24,32,{f:'b',t:1}));p.leaf(100,430,-1.9,30).leaf(300,430,-1.2,30);return'<text x="200" y="244" font-size="33">Maati and mirrors</text>'},
+title(p,w){p.o(200,64,30,30,{});for(let i=0;i<12;i++){const a=i*.5236;p.mi(200+42*Math.cos(a),64+42*Math.sin(a),7,'agbs'[i%4])}p.mi(200,64,17,'s','o');mor(p,96,376,1);mor(p,304,376,-1);return`<text x="200" y="184" font-size="57">Ahmedabad</text><text class="s" x="200" y="226" font-size="28">Scroll to drive</text>`},
+teen(p){p.r(16,212,288,228,{f:'w'}).arch(36,286,68,154,{f:'n'}).arch(118,254,84,186,{f:'n'}).arch(216,286,68,154,{f:'n'});p.row(28,292,200,24,9,'asgsbs','t').row(36,284,232,31,6,'sa');return`<text class="s" x="160" y="172" font-size="22">Teen Darwaza</text>`},
+jali(p,w){const x=w/2;p.arch(x-124,78,248,362,{f:'w'}).arch(x-106,100,212,322);p.s([[x,420],[x-5,350],[x+5,270],[x-2,190],[x,130]]);for(const[y,r]of[[392,74],[340,86],[288,86],[236,76],[188,56]])for(const d of[-1,1]){p.s([[x,y],[x+d*r*.5,y-34],[x+d*r,y-22],[x+d*r,y+6],[x+d*r*.72,y+8],[x+d*r*.7,y-8]],{t:1});p.leaf(x+d*r*.42,y-20,d>0?-.9:-2.24,19,'g').leaf(x+d*r*.5,y-18,d>0?.9:2.24,16,'a').mi(x+d*r*.84,y-6,5,'s','o')}p.leaf(x,132,-1.57,24,'b')},
+ambaji(p,w){const x=w/2;p.r(x-126,340,252,100,{f:'w'});[-1,1].forEach(d=>{p.put(`M${x+d*92-34} 340L${x+d*92-8} 238H${x+d*92+8}L${x+d*92+34} 340Z`,{f:'a'}).mi(x+d*92,228,6,'b','o');p.row(x+d*92-18,x+d*92+18,316,18,6,'bs').row(x+d*92-9,x+d*92+9,284,18,6,'sb');p.arch(x+d*92-19,360,38,80,{f:'b'})});
+p.put(`M${x-58} 340L${x-46} 276H${x-36}L${x-28} 218H${x-19}L${x-10} 160H${x+10}L${x+19} 218H${x+28}L${x+36} 276H${x+46}L${x+58} 340Z`,{f:'w'}).l([[x,158],[x,112]]).s([[x-14,114],[x-14,132],[x,138],[x+14,132],[x+14,114]]);p.row(x-44,x+44,322,22,8,'abg').row(x-34,x+34,296,17,6,'sa').row(x-24,x+24,258,16,6,'abg').row(x-15,x+15,234,15,5,'sa').mi(x,192,9,'b','o');flag(p,x+92,222);p.arch(x-28,356,56,84,{f:'n'});p.l([[x,362],[x,376]],{t:1}).mi(x,384,6,'a','o').l([[x-136,340],[x+136,340]])},
+river(p,w){waves(p,10,w-10,[404,430]);p.l([[14,376],[w-14,376]]).l([[14,338],[w-14,338]]);for(let i=0;i<9;i++)p.l([[24+i*44,338],[24+i*44,376]],{t:1});p.row(46,w-46,357,44,7,'bsgs');[70,w-70].forEach(x=>p.l([[x,338],[x,196]]).o(x,180,15,15,{f:'a'}));guy(p,166,338,'b');guy(p,204,338,'a');
+[[128,122,'b'],[212,150,'a'],[290,104,'g']].forEach(([x,y,c],i)=>p.l([[x,y-28],[x+22,y],[x,y+28],[x-22,y]],{z:1,f:c,t:1}).mi(x,y,5,'w').s([[x,y+28],[x+12,y+52],[x-8,y+76],[x+10,y+100]],{t:1}))},
+atal(p,w){waves(p,10,w-10,[412,434]);const N=10,X=i=>24+(w-48)*i/N,Y=i=>352-206*Math.sin(Math.PI*(.12+.76*i/N))**1.5;for(let i=0;i<N;i++){p.l([[X(i),Y(i)],[X(i+1),Y(i+1)],[X(i+.5),352]],{z:1,f:'agbs'[i%4],t:1});if(i<N-1)p.mi(X(i+1),(Y(i+1)+352)/2+18,7,'sab'[i%3])}
+const A=[];for(let i=0;i<=N;i++)A.push([X(i),Y(i)]);p.l(A).l([[8,352],[w-8,352]]).l([[8,378],[w-8,378]]);p.row(24,w-24,365,22,6,'sb');[110,w-110].forEach(x=>p.r(x-13,378,26,34,{f:'w'}))},
+patang(p,w){const x=w/2;p.r(x-86,384,172,56,{f:'w'}).arch(x-18,396,36,44,{f:'n'}).l([[x-26,384],[x-15,240],[x+15,240],[x+26,384]],{z:1,f:'w'});for(let i=0;i<5;i++)p.mi(x,368-i*27,8,'asbsg'[i]);p.put(`M${x-94} 212L${x-58} 244H${x+58}L${x+94} 212Z`,{f:'a'}).r(x-98,174,196,38,{f:'b'}).put(`M${x-98} 174Q${x} 116 ${x+98} 174Z`,{f:'w'});for(let i=1;i<7;i++)p.l([[x-98+i*28,174],[x-98+i*28,212]],{t:1});p.l([[x,144],[x,100]]).mi(x,94,6,'a','o');p.row(x-52,x+52,228,21,6,'sg');
+[[x-104,300,'g'],[x+104,286,'a']].forEach(([u,v,c])=>p.l([[u,v-24],[u+18,v],[u,v+24],[u-18,v]],{z:1,f:c,t:1}).s([[u,v+24],[u+9,v+40],[u-7,v+56],[u+6,v+72]],{t:1}))},
+mall(p,w){p.r(24,190,w-48,250,{f:'w'}).r(44,214,w-88,120,{f:'b'});for(let i=1;i<6;i++)p.l([[44+i*(w-88)/6,214],[44+i*(w-88)/6,334]],{t:1});p.l([[44,274],[w-44,274]],{t:1});p.l([[14,190],[w-14,190]]).l([[24,346],[w-24,346]]);p.row(40,w-40,176,24,7,'asgsbs','t');p.arch(w/2-44,362,88,78,{f:'n'}).l([[w/2,370],[w/2,440]],{t:1});[[84,'a'],[w-84,'g']].forEach(([x,c])=>p.r(x-24,388,48,52,{f:c}).s([[x-11,388],[x-10,368],[x+10,368],[x+11,388]],{t:1}).mi(x,414,8,'w'));
+[[96,'s'],[200,'a'],[304,'s']].forEach(([x,c])=>p.mi(x,140-(x===200?14:0),x===200?16:10,c))},
+events(p,w){p.r(44,196,312,190,{f:'b'}).put('M44 196H356V214Q343 236 330 214Q317 236 304 214Q291 236 278 214Q265 236 252 214Q239 236 226 214Q213 236 200 214Q187 236 174 214Q161 236 148 214Q135 236 122 214Q109 236 96 214Q83 236 70 214Q57 236 44 214Z',{f:'a'});p.row(60,340,182,24,7,'asgb','t');
+p.r(136,248,128,84,{f:'w'}).l([[136,272],[264,272]]).l([[166,238],[166,256]]).l([[234,238],[234,256]]);for(let i=0;i<8;i++)p.mi(158+i%4*28,288+(i>>2)*24,7,i===5?'a':'s');
+p.r(76,336,34,50,{f:'a'}).l([[93,336],[93,318],[104,306]],{t:1}).mi(106,303,5,'w','o').mi(93,360,7,'w');guy(p,304,386,'g');
+p.l([[24,386],[w-24,386]]).l([[24,386],[24,440]]).l([[w-24,386],[w-24,440]]);p.row(50,w-50,412,30,8,'asbg');[[110,110],[200,92],[290,110]].forEach(([x,y],i)=>p.l([[x,y-28],[x+20,y],[x,y+28],[x-20,y]],{z:1,f:'gab'[i],t:1}).mi(x,y,5,'w'))},
+parimal(p,w){[[64,226,50],[336,214,54],[134,262,34],[270,258,34]].forEach(([x,y,q])=>{p.l([[x,392],[x,y+q*.6]]).o(x,y,q*.84,q);for(let i=0;i<11;i++)p.leaf(x+q*.2*Math.cos(i*.571),y+q*.2*Math.sin(i*.571),i*.571,q*.58,i%4?'g':'a')});
+p.put('M146 330L200 288L254 330Z',{f:'a'}).l([[160,330],[160,392]]).l([[240,330],[240,392]]).l([[146,330],[254,330]]);p.mi(200,280,6,'b','o').mi(200,314,7,'w');p.l([[172,372],[228,372]]).l([[178,372],[178,392]],{t:1}).l([[222,372],[222,392]],{t:1}).l([[172,356],[228,356]],{t:1});
+p.l([[14,392],[w-14,392]]);waves(p,10,w-10,[414,436]);[[86,418],[318,420]].forEach(([x,y])=>{[-2.5,-2,-1.57,-1.14,-.64].forEach((a,i)=>p.leaf(x,y,a,26,i%2?'w':'a'))});[[110,130],[176,108],[262,128]].forEach(([u,v])=>p.s([[u-20,v-6],[u-9,v-14],[u,v],[u+9,v-14],[u+20,v-6]],{t:1}))},
+lawg(p,w){p.l([[24,150],[w-24,150]]).l([[40,150],[40,440]]).l([[w-40,150],[w-40,440]]);p.row(56,w-56,134,24,6,'asgb','t');
+[[106,'a','b'],[200,'b','a'],[294,'g','a']].forEach(([x,c,d])=>{p.l([[x,150],[x,176]],{t:1}).l([[x-26,190],[x,176],[x+26,190]],{t:1}).l([[x-22,190],[x+22,190],[x+17,222],[x-17,222]],{z:1,f:d}).l([[x-22,192],[x-36,212]]).l([[x+22,192],[x+36,212]]);p.row(x-11,x+11,206,11,4.5,'sw');
+p.put(`M${x-15} 238H${x+15}L${x+45} 344Q${x+30} 354 ${x+15} 344Q${x} 354 ${x-15} 344Q${x-30} 354 ${x-45} 344Z`,{f:c});[-.5,0,.5].forEach(k=>p.l([[x+k*24,240],[x+k*62,342]],{t:1}));[-32,-11,11,32].forEach(k=>p.mi(x+k*.98,326,6,d+'')) ;[-20,0,20].forEach(k=>p.mi(x+k,290,5,'s'))});
+p.r(52,376,w-104,64,{f:'w'});for(let i=0;i<10;i++)p.mi(74+i*28,408,11,'absg'[i%4])},
+manek(p,w){p.put('M318 96A30 30 0 1 0 346 138A24 24 0 0 1 318 96Z',{f:'a',t:1});[[70,120],[130,96],[230,108],[376,176]].forEach(([x,y],i)=>p.mi(x,y,8,i%2?'a':'s'));p.s([[10,190],[100,226],[200,196],[300,226],[w-10,190]],{t:1});[40,90,140,190,240,290,340].forEach((x,i)=>p.l([[x,204],[x,222]],{t:1}).mi(x,230,8,'a','o'));
+[[14,'a'],[142,'g'],[270,'b']].forEach(([x,c])=>{for(let i=0;i<4;i++)p.put(`M${x+i*29} 268V292Q${x+14.5+i*29} 312 ${x+29+i*29} 292V268Z`,{f:i%2?'w':c,t:1});p.l([[x+6,300],[x+6,440]]).l([[x+110,300],[x+110,440]]);guy(p,x+58,376,'w');p.r(x+6,366,104,74,{f:'w'});p.row(x+20,x+96,404,19,8,c+'s')})},
+kankaria(p,w){p.o(200,166,56,60,{f:'a'}).s([[200,106],[172,160],[190,224]],{t:1}).s([[200,106],[228,160],[210,224]],{t:1}).l([[176,220],[186,256]],{t:1}).l([[224,220],[214,256]],{t:1}).r(182,256,36,24,{f:'n',t:1});p.mi(200,164,9,'b').mi(166,164,7,'g').mi(234,164,7,'g');
+p.l([[14,392],[w-14,392]]);[[74,'g'],[326,'g']].forEach(([x])=>{p.l([[x,392],[x,346]]).o(x,316,36,36);for(let i=0;i<8;i++)p.leaf(x+8*Math.cos(i*.785),316+8*Math.sin(i*.785),i*.785,23,i%3?'g':'s')});p.r(150,336,100,56,{f:'w'}).arch(166,350,24,42,{f:'b'}).arch(210,350,24,42,{f:'b'}).l([[140,336],[200,304],[260,336]],{z:1,f:'a'});waves(p,10,w-10,[412,434])},
+jain(p,w){p.r(28,330,344,110,{f:'w'});[[86,190,38],[314,190,38],[200,112,56]].forEach(([x,y,h])=>{p.put(`M${x-h} 330Q${x-h*.86} ${y+70} ${x-10} ${y}H${x+10}Q${x+h*.86} ${y+70} ${x+h} 330Z`,{f:'w',gl:1}).mi(x,y-12,6,'a','o');for(let i=0;i<5;i++){const q=(i+1)/5.6,v=y+(330-y)*q;p.row(x-h*q*.66,x+h*q*.66,v,17,5,['as','sg','bs'][i%3])}});[143,257].forEach(x=>p.put(`M${x-24} 330Q${x-24} 292 ${x} 286Q${x+24} 292 ${x+24} 330Z`,{f:'s'}).mi(x,278,4,'a','o'));flag(p,200,94);[54,112,232,290].forEach((x)=>p.arch(x,358,46,82,{f:'b'}));p.arch(172,346,56,94,{f:'n'});p.l([[18,330],[w-18,330]])},
+ashram(p,w){p.put('M22 286L78 212H322L378 286Z',{f:'n'});for(let i=1;i<9;i++)p.l([[78+i*27,214],[22+i*39.5,284]],{t:1});p.r(44,286,312,154,{f:'w'});[70,132,194,256,318].forEach(x=>p.l([[x,286],[x,404]]));p.r(82,318,38,86,{f:'n',t:1}).r(268,318,38,86,{f:'n',t:1}).l([[34,404],[366,404]]);p.o(176,362,30,30,{f:'a',t:1});for(let i=0;i<8;i++)p.l([[176,362],[176+28*Math.cos(i*.785),362+28*Math.sin(i*.785)]],{t:1});p.mi(176,362,6,'b','o').l([[150,398],[246,398]],{t:1}).l([[232,398],[232,366]],{t:1}).s([[178,332],[210,340],[232,366]],{t:1});
+[[92,150],[150,118],[300,140]].forEach(([u,v])=>p.s([[u-20,v-6],[u-9,v-14],[u,v],[u+9,v-14],[u+20,v-6]],{t:1}));p.row(60,340,302,28,5,'sa')},
+gufa(p,w){[[90,346,72],[310,350,70],[200,300,92]].forEach(([x,y,q],k)=>{p.put(`M${x-q} 440Q${x-q-8} ${y-40} ${x} ${y-q*.9}Q${x+q+8} ${y-40} ${x+q} 440Z`,{f:'w'});for(let i=0;i<26;i++){const a=i*2.4,d=Math.sqrt(i/26)*q*.72;p.mi(x+d*Math.cos(a),y+26+d*.86*Math.sin(a),6.5,'sbswag'[i%6])}});[[90,270],[200,202],[310,276]].forEach(([x,y])=>p.r(x-11,y-16,22,22,{f:'b'}).l([[x-17,y-16],[x+17,y-16]]));p.s([[20,436],[70,412],[120,430],[170,398],[230,424],[290,396],[340,420],[372,392]]).mi(376,388,6,'n','o');p.arch(178,376,44,64,{f:'n'})},
+roza(p,w){p.r(92,262,216,130,{f:'w'}).put('M128 262Q126 178 200 158Q274 178 272 262Z',{f:'s'}).mi(200,148,7,'a','o');[108,276].forEach(x=>p.put(`M${x-16} 262Q${x-16} 236 ${x+4} 230Q${x+24} 236 ${x+24} 262Z`,{f:'w'}));[106,156,206,256].forEach(x=>p.arch(x,298,40,94,{f:'n'}));p.row(104,296,280,24,6,'bsas');[[26,72],[318,72]].forEach(([x,q])=>{p.l([[x-6,318],[x+q,318]]);[0,.5,1].forEach(i=>p.l([[x+4+i*(q-14),318],[x+4+i*(q-14),392]]))});p.l([[14,392],[w-14,392]]).l([[14,402],[w-14,402]],{t:1});waves(p,10,w-10,[420,440]);p.row(146,254,222,22,6,'bg')},
+lothal(p,w){for(let y=0;y<6;y++)for(let x=0;x<6;x++){const a=24+x*42+(y%2)*18,b=302+y*23;if(a<254)p.r(a,b,40,21,{f:(x+y)%3?'w':'a',t:1})}p.put('M302 306Q262 330 266 378Q270 420 296 436H336Q362 420 366 378Q370 330 330 306Z',{f:'a'}).l([[296,304],[290,286],[342,286],[336,304]],{z:1,f:'n'});p.row(280,354,352,18,6,'bs').row(280,354,388,18,6,'sg').l([[270,368],[362,368]],{t:1});
+p.r(56,128,130,130,{f:'s'}).s([[78,206],[86,178],[120,172],[152,176],[158,206]],{z:1,f:'n',t:1}).l([[90,206],[90,232]]).l([[146,206],[146,232]]).s([[150,180],[166,170],[164,152]],{t:1});p.row(76,166,146,18,4.5,'b');p.o(290,176,34,34,{f:'a'});for(let i=0;i<12;i++)p.mi(290+52*Math.cos(i*.5236),176+52*Math.sin(i*.5236),8,'as'[i%2])},
+modhera(p,w){p.o(200,142,34,34,{f:'a'});for(let i=0;i<12;i++)p.mi(200+54*Math.cos(i*.5236),142+54*Math.sin(i*.5236),i%2?7:10,'as'[i%2]);p.l([[88,246],[118,214],[282,214],[312,246]],{z:1,f:'w'}).r(98,246,204,74,{f:'w'});[110,150,214,254].forEach(x=>p.arch(x,260,34,60,{f:'n',t:1}));p.arch(184,254,30,66,{f:'b'});p.row(126,274,230,21,6,'sbsa');for(let i=0;i<4;i++){const h=184-i*32,y=320+i*30;p.l([[200-h,y],[200+h,y]]).l([[200-h,y],[200-h,y+30]]).l([[200+h,y],[200+h,y+30]]);for(let x=200-h+20;x<200+h-10;x+=30)p.mi(x,y+16,7,'asbg'[(i+Math.round(x/30))%4],'t')}},
+champaner(p,w){p.put('M10 440L96 250L150 296L236 146L330 268L392 440Z',{f:'g'});p.r(222,122,28,26,{f:'w',t:1}).l([[218,122],[236,98],[254,122]],{z:1,f:'a',t:1});p.r(84,322,232,118,{f:'w'});[[200,302,44],[128,310,28],[272,310,28]].forEach(([x,y,q])=>p.put(`M${x-q} 322Q${x-q} ${y-q*.8} ${x} ${y-q}Q${x+q} ${y-q*.8} ${x+q} 322Z`,{f:'s'}).mi(x,y-q-8,5,'a','o'));[70,330].forEach(x=>{p.r(x-13,250,26,190,{f:'w'}).l([[x-17,250],[x,220],[x+17,250]],{z:1,f:'a'});p.mi(x,290,6,'b').mi(x,330,6,'g').mi(x,370,6,'b')});[100,144,212,256].forEach(x=>p.arch(x,358,40,82,{f:'n',t:1}));p.arch(180,346,40,94,{f:'b'});p.row(98,302,336,22,5,'as')},
+polo(p,w){p.put('M8 392Q70 250 150 356L250 356Q330 230 392 392V440H8Z',{f:'b',t:1});p.r(146,330,108,110,{f:'w'}).put('M152 330Q160 250 196 226H206Q240 250 248 330Z',{f:'a'}).arch(180,364,40,76,{f:'n'});p.row(166,236,306,18,6,'ns').row(178,224,276,16,5,'sn').l([[138,330],[262,330]]);[[56,252,54],[116,330,34],[342,240,56],[284,334,34]].forEach(([x,y,q])=>{p.l([[x,440],[x,y+q*.6]]).o(x,y,q*.84,q);for(let i=0;i<11;i++)p.leaf(x+q*.2*Math.cos(i*.571),y+q*.2*Math.sin(i*.571),i*.571,q*.58,i%4?'g':'s')});bird(p,196,150,.7,'a')},
+temple(p,w){const x=w/2;p.r(x-128,318,256,122,{f:'w'}).put(`M${x-62} 318Q${x-54} 180 ${x-14} 126H${x+14}Q${x+54} 180 ${x+62} 318Z`,{f:'w'}).o(x,118,18,9,{f:'a'});flag(p,x,108);[-1,1].forEach(d=>{p.put(`M${x+d*122} 318Q${x+d*116} 262 ${x+d*96} 244Q${x+d*74} 262 ${x+d*70} 318Z`,{f:'w'}).mi(x+d*96,290,10,'g').mi(x+d*96,234,5,'a','o');p.arch(x+d*88-22,348,44,92,{f:'b'})});[[46,300],[40,264],[32,226],[22,188],[12,154]].forEach(([r,y],i)=>p.row(x-r,x+r,y,18,6,['asg','bs','gsa'][i%3]));p.arch(x-30,336,60,104,{f:'n'});p.row(x-118,x+118,330,20,4,'s','o')},
+hanuman(p,w){const x=w/2;p.r(x-104,268,208,172,{f:'w'}).put(`M${x-84} 268Q${x-84} 184 ${x} 162Q${x+84} 184 ${x+84} 268Z`,{f:'a'}).o(x,152,8,8,{f:'a',t:1});flag(p,x,142);p.row(x-92,x+92,284,23,7,'as','t').arch(x-40,312,80,128,{f:'n'}).l([[x,412],[x,364]]).o(x,350,17,17,{f:'a'}).l([[x,332],[x,326]],{t:1}).l([[x-10,414],[x+10,414]],{t:1});[-1,1].forEach(d=>{p.l([[x+d*72,326],[x+d*72,344]],{t:1}).put(`M${x+d*72-14} 372Q${x+d*72-12} 344 ${x+d*72} 344Q${x+d*72+12} 344 ${x+d*72+14} 372Z`,{f:'a',t:1}).mi(x+d*72,380,4,'s','o')})},
+bridge(p,w){p.l([[0,536],[w,536]]);for(let k=0;k<3;k++){const a=70+k*275,A=[];for(let i=0;i<=8;i++)A.push([a+i*32.5,536-150*Math.sin(i/8*Math.PI)]);p.s(A);for(let i=1;i<8;i++){p.l([A[i],[A[i][0],536]],{t:1});if(i<7)p.l([[A[i][0],536],A[i+1]],{t:1})}A.forEach(([u,v],i)=>i%8&&p.mi(u,v-12,6,'bs'[i%2]))}p.o(480,170,40,40,{f:'a'});for(let i=0;i<12;i++){const t=i*.5236;p.mi(480+60*Math.cos(t),170+60*Math.sin(t),9,'as'[i%2])}[[270,110],[320,140],[640,120],[700,96]].forEach(([u,v])=>p.s([[u-20,v-6],[u-9,v-14],[u,v],[u+9,v-14],[u+20,v-6]],{t:1}));return`<text class="s" x="480" y="286" font-size="24">Sabarmati</text>`},
+iim(p){p.r(16,212,368,228,{f:'w'});[72,200,328].forEach((x,i)=>{const r=i===1?62:40;p.o(x,304,r,r,{f:'n'});for(let k=0;k<(i===1?16:12);k++){const a=k/(i===1?16:12)*6.283;p.mi(x+(r+11)*Math.cos(a),304+(r+11)*Math.sin(a),5,'as'[k%2])}p.arch(x-20,392,40,48,{f:'n',t:1})});return`<text class="s" x="200" y="178" font-size="22">IIM Ahmedabad</text>`},
+vav(p,w){vav(p,w/2,4,180)},
+rani(p,w){vav(p,w/2,5,184)},
+thol(p,w){waves(p,10,w,[400,428]);p.l([[86,392],[86,270]]).o(86,206,58,62);for(let i=0;i<12;i++)p.leaf(86+16*Math.cos(i*.5236),206+16*Math.sin(i*.5236),i*.5236,36,i%3?'g':'s');bird(p,210,336,1.15);bird(p,310,350,.95,'s');[[210,150],[270,120],[320,164]].forEach(([u,v])=>p.s([[u-22,v-6],[u-10,v-15],[u,v],[u+10,v-15],[u+22,v-6]],{t:1}))},
+nal(p,w){p.o(300,146,34,34,{f:'a'});for(let i=0;i<12;i++)p.mi(300+52*Math.cos(i*.5236),146+52*Math.sin(i*.5236),8,'as'[i%2]);bird(p,70,322,1.3,'a');bird(p,150,346,1,'w');p.put('M206 372H372Q352 412 322 412H250Q220 412 206 372Z',{f:'n'});guy(p,262,374,'b');guy(p,304,374,'g');p.l([[334,296],[352,428]],{t:1});waves(p,10,w,[420,440])},
+unity(p,w){const x=w/2;p.l([[x-92,440],[x-70,382],[x+70,382],[x+92,440]],{z:1,f:'w'}).row(x-66,x+66,412,22,8,'bs','t');p.o(x,112,17,20,{f:'n'}).put(`M${x-34} 146Q${x} 128 ${x+34} 146L${x+42} 262L${x+30} 382H${x-30}L${x-42} 262Z`,{f:'n'}).l([[x-12,140],[x+4,262],[x-4,374]],{t:1}).l([[x+14,140],[x+22,250]],{t:1}).l([[x-34,150],[x-40,250]],{t:1}).l([[x+34,150],[x+40,250]],{t:1}).l([[x,270],[x,380]],{t:1});waves(p,6,130,[424]);waves(p,280,w,[424]);[[70,150],[110,196],[330,130],[300,190]].forEach(([u,v],i)=>p.mi(u,v,9,'asbg'[i]))}
+};
+/* ---- borders: blue band, hanging fringe, vine ---- */
+const edge=(p,w)=>{p.l([[0,-36],[w,-36]]);p.row(10,w-10,-25,20,6,'b');p.l([[0,-14],[w,-14]]);for(let x=0;x<w;x+=40){p.put(`M${x} -14Q${x+20} 16 ${x+40} -14`,{t:1}).mi(x+20,12,7,'sasg'[(x/40)%4],'v')}
+  p.l([[0,440],[w,440]]).l([[0,551],[w,551]]).l([[0,595],[w,595]]);for(let x=0;x<w;x+=80){p.put(`M${x} 573Q${x+20} 552 ${x+40} 573T${x+80} 573`,{t:1}).mi(x+20,580,7,'agb'[(x/80)%3]).mi(x+60,566,7,'s')}};
+const veg='<svg viewBox="0 0 14 14" role="img" aria-label="Veg"><rect x="1" y="1" width="12" height="12" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="7" cy="7" r="3" fill="currentColor"/></svg>';
+const EM={cup:'☕',glass:'🧋',chai:'🍵',bowl:'🥗',pizza:'🍕',fafda:'🥨',khaman:'🥨',thali:'🍛',egg:'🍳',sand:'🥪',momo:'🥟',wok:'🍜',khichdi:'🍲',dosa:'🫓',taco:'🌮',paddle:'🏓',dish:'🍽️',jali:'🕌',temple:'🛕',bhajiya:'🧆',manek:'🌙',lawg:'👗',parimal:'🪷',events:'📅',kankaria:'🎈',jain:'🛕',ashram:'🕊️',gufa:'🎨',roza:'🕌',lothal:'🏺',modhera:'☀️',champaner:'⛰️',polo:'🌳',ice:'🍨',croissant:'🥐',pav:'🍛',river:'🌊',atal:'🌉',patang:'🪁',mall:'🛍️',ambaji:'🛕',hanuman:'🛕',vav:'🏛️',rani:'🏛️',thol:'🦆',nal:'🦩',unity:'🗿',kitli:'🍵'},ONE={'Swati Snacks':'🥨','Nini’s Kitchen':'🍝'},CAT={See:'🛕',Gujarati:'🥨',Breakfast:'🍳',Meals:'🍛','Cafés':'☕','Day trips':'🦩',Group:'🍵'};
+const em=s=>ONE[s.n]||EM[s.f||s.m]||'',ic=e=>e?`<span class="em" aria-hidden="true">${e}</span>`:'';
+const BY='<a href="https://tirth.today" target="_blank" rel="noopener">by tirth.today 🦇</a>',lots=[],shops=[];
+const add=(s,w,p,tx,cls,ed)=>{const el=document.createElement('div');el.className='lot'+(cls||'');el.innerHTML=`<svg viewBox="0 -46 ${w} 646" preserveAspectRatio="none" ${s.n&&!s.start?`role="img" aria-label="${s.n}"`:'aria-hidden="true"'}>${ed?ed.out()+`<g class="c">${p.out()}${tx||''}</g>`:p.out()}</svg>`;el.s=s;el.w=w;el.ms=[...el.querySelectorAll('.m')].map(e=>({e,x:+e.dataset.x,y:+e.dataset.y+46,k:e.dataset.k,a:rn()*6.28,v:0}));$('world').append(el);return el};
+{const p=new Pen();edge(p,1600);gem(p,1390,232);gem(p,970,232);gem(p,550,232);add({},1600,p,'',' pre')}
+STOPS.forEach(s=>{const p=new Pen(),ed=new Pen(),w=s.w||(s.z?160:320),x=w/2;let tx='';edge(ed,w);
+  if(s.z){const L=s.z.split(' '),A=L.length>2?[L[0],L.slice(1).join(' ')]:L;p.put('M26 440V352Q26 304 80 304Q134 304 134 352V440Z',{f:'w'}).put('M26 352Q26 304 80 304Q134 304 134 352Z',{f:'a',no:1}).l([[26,352],[134,352]],{t:1});if(s.km)A.push(s.km+' km');A.forEach((t,i)=>tx+=`<text class="s" data-w="96" x="80" y="${(A.length===1?404:A.length===2?390:380)+i*23}" font-size="${t.length>9?15.5:t.length>7?17:20}">${t}</text>`);}
+  else if(s.m){tx=MARK[s.m](p,w)||'';if(s.n&&!s.start)tx+=`<rect class="bd" x="${x}" y="32" width="0" height="38" rx="6"/><text data-w="${w-40}" x="${x}" y="58" font-size="${Math.min(34,(w-36)/(s.n.length*.58)).toFixed(1)}">${s.n}</text>`}
+  else{const h=x-(s.w?30:26);FRONT[s.t](p,x,h,s.c,s.hi,s.f==='cup');FOOD[s.f](p,s.hi?x-84:x);p.r(x-h-6,150,h*2+12,56,{f:'w'});if(s.hi){[0,1,2].forEach(k=>guy(p,x+58+k*34,440,'bga'[k]));tx+=`<text x="${x+88}" y="104" font-size="58">1900</text>`}
+    const fs=Math.min(35,(h*2-30)/(s.n.length*.53));tx+=`<rect class="bd" x="${x-h-1}" y="155" width="${h*2+2}" height="46"/><text data-w="${h*2-26}" x="${x}" y="${(178+fs*.34).toFixed(1)}" font-size="${fs.toFixed(1)}">${s.n}</text>`;p.row(x-h+2,x+h-2,142,22,6,s.c+'s','t')}
+  if(s.m&&s.n&&!s.start)p.m=p.m.replace(/$/,'');
+  const el=add(s,w,p,tx,s.n&&!s.start?' shop':'',ed);lots.push(el);if(s.n&&!s.start)shops.push(el)});
+{const p=new Pen();edge(p,1600);gem(p,210,232);gem(p,630,232);gem(p,1050,232);add({},1600,p,'',' post')}
+const every=[...$('world').children],pre=every[0],post=every[every.length-1],stops=lots.filter(l=>l.s.n),road=$('road'),scene=$('scene');
+/* the auto */
+{const p=new Pen();p.put('M20 112Q12 66 34 22Q90 8 142 14Q172 56 184 112Z',{f:'g'}).put('M24 56Q28 28 36 18Q90 6 142 12Q158 30 168 50Z',{f:'a'}).put('M58 58H116V96H58Z',{f:'w',t:1}).put('M126 56L160 53L170 84H128Z',{f:'b',t:1}).o(96,72,8,9,{f:'n',t:1}).l([[84,96],[88,84],[106,84],[110,96]],{t:1}).l([[106,86],[134,78]],{t:1}).l([[12,112],[190,112]]).o(186,96,5,6,{f:'w',gl:1,t:1});p.row(40,150,30,18,5,'sb').row(30,52,84,22,5,'as');
+const wh=x=>{const q=new Pen();q.o(x,126,16,16,{f:'n'});for(let i=0;i<6;i++)q.mi(x+8.5*Math.cos(i*1.047),126+8.5*Math.sin(i*1.047),4,'s','o');return`<g class="wh">${q.out()}</g>`};
+$('auto').innerHTML=`<svg viewBox="0 0 210 150"><g id="bod">${p.out()}</g>${wh(46)}${wh(160)}</svg>`}
+$('all').innerHTML=['See','Gujarati','Breakfast','Meals','Cafés','Events','Day trips','Group'].map(k=>`<section><h2>${k}</h2><ul>${shops.map((e,i)=>({e,i})).filter(o=>o.e.s.k===k).sort((x,y)=>k==='Day trips'?0:x.e.s.n.localeCompare(y.e.s.n)).map(({e,i})=>`<li><button data-i="${i}">${ic(em(e.s))}${e.s.n}</button></li>`).join('')}</ul></section>`).join('');
+
+/* ---- driving and light ---- */
+let ga=0,flying=0,S=1,W=0,cx=0,now=null,fly=0,lastX=0,vel=0,lean=0,awake=false,idle=0,setR=false,pt=null;const wheels=document.querySelectorAll('.wh');
+const mid=el=>el.L+el.w*S/2-W/2;
+const size=()=>{const keep=now;S=scene.clientHeight/646;W=scene.clientWidth;cx=W/2;pre.style.width=Math.max(0,cx-lots[0].w*S/2)+'px';post.style.width=Math.max(0,cx-lots[lots.length-1].w*S/2)+'px';every.forEach(l=>{if(l!==pre&&l!==post)l.style.width=Math.round(l.w*S)+'px'});every.forEach(l=>l.L=l.offsetLeft);
+  const A=$('auto').style;A.width=210*S+'px';A.height=150*S+'px';A.left=cx-100*S+'px';A.top=(551+46-144)*S+'px';$('fab').style.top=Math.max(8,122*S)+'px';if(keep&&!flying)road.scrollLeft=mid(keep);see();wake()};
+const see=()=>{const x=road.scrollLeft,c=x+W/2;let best=null,bd=1e9;for(const l of stops){const d=Math.abs(l.L+l.w*S/2-c);if(d<bd){bd=d;best=l}}
+  const mx=road.scrollWidth-road.clientWidth;setR=true;$('rg').value=mx?x/mx*1000:0;$('sk').style.setProperty('--p',`calc(28px + (100% - 56px)*${mx?(x/mx).toFixed(4):0})`);setR=false;
+  if(best!==now){now?.classList.remove('near');now=best;now.classList.add('near');const s=now.s;$('nm').innerHTML=`<span>${s.n}</span>${ic(em(s))}`;$('nt').textContent=s.start===2?'One last chai.':s.start?'A local’s guide to Ahmedabad.':s.note;
+    $('links').classList.toggle('all',s.start===1);$('links').innerHTML=s.start===2?BY:s.start?['See','Gujarati','Breakfast','Meals','Cafés','Day trips'].map(k=>`<button data-k="${k}">${ic(CAT[k])}${k}</button>`).join(''):s.soon?(s.join?`<a href="${s.join}" target="_blank" rel="noopener">Ask to join</a>`:'<span id="soon">Opening soon</span>'):s.l?s.l.map(([t,u])=>`<a href="${u}" target="_blank" rel="noopener">${t}</a>`).join(''):s.o.map(o=>`<a href="${url(s,o).replace(/&/g,'&amp;')}" target="_blank" rel="noopener">${o}${s.v&&o==='Vijay Cross Roads'?veg:''}</a>`).join('');$('links').scrollLeft=0}};
+$('links').onclick=e=>{const b=e.target.closest('button');if(b)go(shops.find(l=>l.s.k===b.dataset.k))};
+/* each mirror is set at its own angle, so it flashes only when the light is right */
+const shine=(m,sx,sy,lx,ly)=>{const dx=(sx-lx)/S,dy=(sy-ly)/S,near=Math.exp(-(dx*dx+dy*dy)/90000);const f=Math.cos(dx*.021+dy*.013+m.a);const v=Math.round((f>0?f**5:0)*(.25+.75*near)*8);if(v!==m.v){m.v=v;const g=GL[m.k],t=v/8;m.e.setAttribute('fill',`rgb(${g.map(c=>Math.round(c+(255-c)*t))})`)}};
+const light=x=>{const lx=pt?pt[0]:cx+90*S,ly=pt?pt[1]:300*S;for(const l of every){const a=l.L-x;if(a>W+40||a+l.w*S<-40)continue;const off=l===pre?pre.offsetWidth-1600*S:0;for(const m of l.ms){const sx=a+off+m.x*S;if(sx>-10&&sx<W+10)shine(m,sx,m.y*S,lx,ly)}}};
+const tick=()=>{const x=road.scrollLeft,d=x-lastX;lastX=x;vel=vel*.8+d*.2;const deg=x/(16*S)*57.3;wheels.forEach(w=>w.style.transform=`rotate(${deg}deg)`);
+  lean+=((still?0:Math.max(-5,Math.min(5,-vel*.25)))-lean)*.2;const hop=!still&&Math.abs(vel)>.5?Math.sin(x/(9*S))*1.6:0;$('bod').setAttribute('transform',`translate(0 ${hop.toFixed(2)}) rotate(${lean.toFixed(2)} 100 112)`);
+  if(!still){const f=Math.round(ga/Math.PI)*Math.PI;if(Math.abs(d)<.1)ga+=(f-ga)*.14;else ga+=d/(70*S);const a=ga,t=(q,h)=>{const c=Math.cos(q);return`translateY(${(-Math.abs(Math.sin(q*2))*h).toFixed(1)}px) scaleX(${((c<0?-1:1)*Math.max(.3,Math.abs(c))).toFixed(2)})`},m=Math.min(1,Math.abs(vel)/2);$('sk').style.setProperty('--f',(-ga*11).toFixed(1)+'px');$('g1').style.transform=t(a,3*m);$('g2').style.transform=t(a+Math.PI,3*m)}
+  light(x);if(Math.abs(d)<.1&&Math.abs(vel)<.05&&Math.abs(lean)<.05&&(still||Math.abs(Math.round(ga/Math.PI)*Math.PI-ga)<.02))idle++;else idle=0;if(idle>3){awake=false;return}requestAnimationFrame(tick)};
+const wake=()=>{idle=0;if(!awake){awake=true;requestAnimationFrame(tick)}};
+const go=el=>{const from=road.scrollLeft,me=++fly;$('list').hidden=true;if(still){road.scrollLeft=mid(el);return}const ms=Math.min(3600,Math.max(500,Math.abs(mid(el)-from)*.75)),t0=performance.now();flying=me;const f=t=>{if(me!==fly){if(flying===me)flying=0;return}const k=Math.min(1,Math.max(0,(t-t0)/ms)),e=k<.5?4*k**3:1-((-2*k+2)**3)/2;road.scrollLeft=from+(mid(el)-from)*e;if(k<1)requestAnimationFrame(f);else flying=0};requestAnimationFrame(f)};
+road.onscroll=()=>{see();wake()};
+road.addEventListener('wheel',e=>{fly++;if(Math.abs(e.deltaY)>Math.abs(e.deltaX)){e.preventDefault();road.scrollLeft+=e.deltaY*(e.deltaMode?30:1)}},{passive:false});
+let dn=null,moved=0;road.onpointerdown=e=>{fly++;moved=0;if(e.pointerType==='mouse')dn={x:e.clientX,s:road.scrollLeft}};
+scene.addEventListener('pointermove',e=>{if(e.pointerType==='mouse'){pt=[e.clientX,e.clientY];wake()}});scene.addEventListener('pointerleave',()=>{pt=null;wake()});
+addEventListener('pointermove',e=>{if(!dn)return;const d=e.clientX-dn.x;moved=Math.max(moved,Math.abs(d));if(moved>4)road.classList.add('drag');road.scrollLeft=dn.s-d});
+addEventListener('pointerup',()=>{dn=null;road.classList.remove('drag')});
+road.onclick=e=>{const l=e.target.closest('.shop');if(l&&moved<5)go(l)};
+const step=d=>{const x=road.scrollLeft,l=d>0?stops.find(s=>mid(s)>x+20):[...stops].reverse().find(s=>mid(s)<x-20);if(l)go(l)};
+road.onkeydown=e=>{const d={ArrowRight:1,ArrowDown:1,' ':1,ArrowLeft:-1,ArrowUp:-1}[e.key];if(d){e.preventDefault();step(d)}};
+$('rg').oninput=e=>{if(setR)return;fly++;road.scrollLeft=e.target.value/1000*(road.scrollWidth-road.clientWidth)};
+$('any').onclick=()=>{let n;do n=shops[Math.floor(Math.random()*shops.length)];while(n===now||n.s.soon||n.s.l);go(n)};
+{const c=shops.find(l=>l.s.soon);if(c.s.join){$('rib').classList.add('live');$('rib').lastChild.textContent='Ask to join'}$('rib').onclick=()=>go(c)}
+document.fonts.ready.then(()=>document.querySelectorAll('#world text[data-w]').forEach(t=>{const b=t.getBBox().width,m=+t.dataset.w;if(b>m)t.setAttribute('font-size',(t.getAttribute('font-size')*m/b).toFixed(1));const q=t.previousElementSibling;if(q?.matches('.bd[rx]')){const u=t.getBBox().width+28;q.setAttribute('x',t.getAttribute('x')-u/2);q.setAttribute('width',u)}}));
+/* search looks at name, note, area, category and the kind of food */
+const KW={cup:'coffee cafe',glass:'cold coffee',chai:'tea chai',bowl:'bowls salad healthy',fafda:'fafda jalebi snacks farsan',khaman:'dhokla snacks farsan',thali:'thali',egg:'eggs omelette',sand:'sandwich',momo:'momos',wok:'chinese noodles asian',dosa:'dosa idli south indian',taco:'mexican tacos',paddle:'table tennis pool games',bhajiya:'pakoda snacks',ice:'dessert ice cream',croissant:'bakery bread dessert',manek:'street food market night',lawg:'shopping clothes navratri garba',mall:'shopping movies',jali:'masjid heritage',roza:'masjid heritage',gufa:'art',temple:'mandir',ambaji:'mandir',hanuman:'mandir',jain:'mandir derasar',vav:'stepwell heritage',rani:'stepwell heritage patan',ashram:'gandhi museum',thol:'birds lake',nal:'birds lake',parimal:'park',kankaria:'zoo family',unity:'sardar patel',river:'sabarmati walk',events:'events ama echai startup'};
+const flat=t=>t.normalize('NFD').replace(/[\u0300-\u036f’'‘.]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ');
+{let z='';for(const l of lots){const e=l.s;if(e.z)z=e.z;if(e.n&&!e.start){const t=[e.n,e.note,z,e.k,...e.o,e.q||'',e.f||'',KW[e.f||e.m]||'',e.v?'veg':''].join(' ');l.k=' '+flat(t)+' '+flat(e.n).replace(/ /g,'')}}}
+const find=()=>{const w=flat($('q').value).trim().split(' ').filter(Boolean);let n=0;$('all').querySelectorAll('section').forEach(c=>{let k=0;c.querySelectorAll('li').forEach(li=>{const ok=w.every(x=>shops[li.firstChild.dataset.i].k.includes(' '+x));li.hidden=!ok;k+=ok});c.hidden=!k;n+=k});$('all').classList.toggle('few',n<9);$('none').textContent=n?'':'Nothing yet. Try another word.';$('res').scrollTop=0};
+$('q').oninput=find;$('q').onkeydown=e=>{if(e.key==='Enter'){const b=[...$('all').querySelectorAll('li:not([hidden]) button')].find(b=>b.offsetParent);if(b&&$('q').value.trim())b.click()}};
+let back='open';const show=(f,b)=>{back=b;$('q').value='';find();$('list').hidden=false;$(f).focus()};
+$('open').onclick=()=>show('shut','open');$('fab').onclick=()=>show('q','fab');
+const close=()=>{$('list').hidden=true;$(back).focus()};$('shut').onclick=close;$('list').onkeydown=e=>{if(e.key==='Escape')close()};
+$('all').onclick=e=>{const b=e.target.closest('button');if(b){go(shops[b.dataset.i]);road.focus({preventScroll:true})}};
+let due=0;new ResizeObserver(()=>{cancelAnimationFrame(due);due=requestAnimationFrame(()=>{const first=!now;size();if(first){road.scrollLeft=0;see()}})}).observe(scene);
+}
+</script>
+</body>
+</html>
