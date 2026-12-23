@@ -56,5 +56,4 @@ Motion must respect `prefers-reduced-motion` (`still` in the JS).
 ## Pending
 
 - Ahmedabad Cartel: add the form link in `join:''`.
-- List: add "More food recos: Foodaholic" at the bottom, once there is a handle.
 - Confirm the areas for Madhupura Ambaji (Madhupura), D’Tallii Eggs (Navrangpura) and Fozzie’s (Bodakdev).
