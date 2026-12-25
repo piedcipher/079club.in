@@ -34,7 +34,7 @@
 | `k` | group: See, Gujarati, Breakfast, Meals, Cafés, Events, Trips, Group |
 | `q` | Google Maps search text |
 | `o` | branches; each becomes a map link searching `q` + branch + "Ahmedabad" |
-| `old:1` | iconic: shows a ★, and search finds it under “iconic” |
+| `old:1` | iconic places and every Hindu temple: shows a ★, and search finds it under “iconic” |
 | `stay:1` | a trip that needs a night; other Trips show as “Day trip”. The page adds this and the `km` to the note |
 | `out:1` | outside the city: the map search ends in "Gujarat" instead |
 | `l` | `[label, url]` links shown in place of map links |
