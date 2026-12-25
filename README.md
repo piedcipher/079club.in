@@ -8,9 +8,12 @@ A local's guide to Ahmedabad. Where to eat, what to see, and day trips.
 
 You ride an auto through Ahmedabad. Scroll, drag or use the arrow keys, and the city goes past.
 
-- **Stops:** places to eat, cafés, temples, old monuments and day trips outside the city.
+- **Stops:** places to eat, cafés, temples, old monuments, events and trips outside the city.
 - **At each stop:** a short note and links to open it in Google Maps.
 - **Looking for something?** Search by name, area or food, or open the List to see every place.
+- **Hungry now?** Tap the pin to see what is near you.
+- **Want a tune?** Tap Music for a garba-style loop, made in the page.
+- **Been there?** Tap "Been here" to add a mirror to your own wall.
 - **Can't decide?** Tap Anywhere and the auto picks a place for you.
 
 The look is clay and paper, inspired by lippan kaam, the mirror wall art of Kutch. The mirrors shine as you drive.
@@ -33,7 +36,7 @@ Everything is in `index.html`.
 ## Good to know
 
 - These are personal picks. Timings, prices and places change, so check before you go.
-- The page has no ads, cookies or tracking code. It loads fonts from Google, and your light or dark choice is saved only on your device.
+- The page has no ads, cookies or tracking code. It loads fonts from Google, and your light or dark choice and the places you mark "Been here" are saved only on your device. If you use Near me, your location stays in the page and is not saved.
 
 ---
 

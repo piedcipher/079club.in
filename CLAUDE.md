@@ -23,7 +23,7 @@
 
 `STOPS` is in driving order. An entry is one of:
 
-- **Area sign:** `{z:'Bodakdev'}`, with `km` for day trips. Stops after it belong to that area, and search uses the area name.
+- **Area sign:** `{z:'Bodakdev'}`, with `km` for trips. Stops after it belong to that area, and search uses the area name.
 - **Food place:** `t` (shop front, a key of `FRONT`) + `f` (food drawing, a key of `FOOD`) + `c` (glass colour: `a` amber, `g` green, `b` blue).
 - **Landmark:** `m` (a key of `MARK`) in place of `t`, `f` and `c`. Without `n` it is scenery only, not a stop.
 - **Title and end cards:** `start:1` and `start:2`.
@@ -31,11 +31,14 @@
 | Field | Meaning |
 |---|---|
 | `n`, `note` | name, short note |
-| `k` | group: See, Gujarati, Breakfast, Meals, Cafés, Events, Day trips, Group |
+| `k` | group: See, Gujarati, Breakfast, Meals, Cafés, Events, Trips, Group |
 | `q` | Google Maps search text |
 | `o` | branches; each becomes a map link searching `q` + branch + "Ahmedabad" |
+| `old:1` | iconic: shows a ★, and search finds it under “iconic” |
+| `stay:1` | a trip that needs a night; other Trips show as “Day trip”. The page adds this and the `km` to the note |
 | `out:1` | outside the city: the map search ends in "Gujarat" instead |
 | `l` | `[label, url]` links shown in place of map links |
+| `aka` | other spellings, for search only |
 | `w` | width; default 320, or 160 for area signs |
 | `soon`, `join` | Cartel only; setting `join` to the form link turns on "Ask to join" and the ribbon |
 
@@ -54,6 +57,12 @@ Everything is SVG drawn by the `Pen` class: clay lines (`l`, `s`, `r`, `o`, `arc
 
 Colours that differ by theme use `light-dark()` variables in `:root`. The site opens in light for everyone, whatever the device setting. The button (`#th`) sets `data-theme`, saved in `localStorage` as `theme`.
 
+The stamp card (“Been here”, `#been`) saves visited place names in `localStorage` as `been`, and `#wall` draws one mirror per place. Renaming a stop's `n` loses its stamp, so avoid it.
+
+Near me (`#near`) sorts stops by distance to the nearest branch, using `AT` (rough centre of each area name used in `o`). Add new area names to `AT`. The location is never sent or saved, and needs HTTPS.
+
+Music (`#mu`) is an original tune made in the page with Web Audio, so there is no file or licence. It stays off until tapped.
+
 Motion must respect `prefers-reduced-motion` (`still` in the JS).
 
 ## Safety
@@ -65,6 +74,4 @@ Motion must respect `prefers-reduced-motion` (`still` in the JS).
 
 ## Pending
 
-- When 079club.in works: change `https://piedcipher.github.io/079club.in/` to `https://079club.in/` in the head of `index.html` (canonical, `og:url`, `og:image`, JSON-LD) and in `llms.txt`. `robots.txt` and `sitemap.xml` already use the domain and only take effect there.
 - Ahmedabad Cartel: add the form link in `join:''`.
-- Confirm the areas for Madhupura Ambaji (Madhupura), D’Tallii Eggs (Navrangpura) and Fozzie’s (Bodakdev).
