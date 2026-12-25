@@ -255,6 +255,13 @@ Timings, prices and places change, so check before you go. Each line gives the n
 - Somnath: Jyotirlinga by the sea. Stay over. Areas: Somnath. About 400 km from the city. Iconic.
 - Dwarka: Krishna’s city, by the sea. Stay over. Areas: Dwarka. About 450 km from the city. Iconic.
 
+## Transport
+
+- AMTS: City buses. [Lal Darwaja terminus](https://www.google.com/maps/search/?api=1&query=AMTS+Bus+Terminus+Lal+Darwaja+Ahmedabad)
+- BRTS: Buses on their own lanes. [Website](https://www.ahmedabadbrts.org/), [Stops](https://www.google.com/maps/search/?api=1&query=BRTS+bus+stop+Ahmedabad)
+- Metro: Runs to Gandhinagar and GIFT City too. [Website](https://www.gujaratmetrorail.com/ahmedabad/), [Stations](https://www.google.com/maps/search/?api=1&query=Metro+station+Ahmedabad)
+- Cabs and autos: Book by app. [Uber](https://www.uber.com/in/en/), [Ola](https://www.olacabs.com/), [Rapido](https://www.rapido.bike/), [Bharat Taxi](https://bharattaxiapp.com/)
+
 ## Community group
 
 - Ahmedabad Cartel: Side projects, tech banter, impromptu café working. Keep it civil. Not open to join yet.

@@ -31,13 +31,13 @@
 | Field | Meaning |
 |---|---|
 | `n`, `note` | name, short note |
-| `k` | group: See, Gujarati, Breakfast, Meals, Cafés, Events, Trips, Group |
+| `k` | group: See, Gujarati, Breakfast, Meals, Cafés, Events, Trips, Transport, Group |
 | `q` | Google Maps search text |
 | `o` | branches; each becomes a map link searching `q` + branch + "Ahmedabad" |
 | `old:1` | iconic places and every Hindu temple: shows a ★, and search finds it under “iconic” |
 | `stay:1` | a trip that needs a night; other Trips show as “Day trip”. The page adds this and the `km` to the note |
 | `out:1` | outside the city: the map search ends in "Gujarat" instead |
-| `l` | `[label, url]` links shown in place of map links |
+| `l` | `[label, url]` links shown in place of map links. These stops don't count as places, and have no “Been here” |
 | `aka` | other spellings, for search only |
 | `w` | width; default 320, or 160 for area signs |
 | `soon`, `join` | Cartel only; setting `join` to the form link turns on "Ask to join" and the ribbon |

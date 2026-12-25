@@ -8,7 +8,7 @@ A local's guide to Ahmedabad. Where to eat, what to see, and day trips.
 
 You ride an auto through Ahmedabad. Scroll, drag or use the arrow keys, and the city goes past.
 
-- **Stops:** places to eat, cafés, temples, old monuments, events and trips outside the city.
+- **Stops:** places to eat, cafés, temples, old monuments, events, trips outside the city, and ways to get around.
 - **At each stop:** a short note and links to open it in Google Maps.
 - **Looking for something?** Search by name, area or food, or open the List to see every place.
 - **Hungry now?** Tap the pin to see what is near you.
